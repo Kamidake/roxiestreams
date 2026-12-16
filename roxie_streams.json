@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T13:32:43+00:00",
+  "scraped_at": "2026-12-16T06:50:18+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -8,17 +8,17 @@
     {
       "name": "World Darts - Day 5",
       "page": "https://roxiestreams.su/darts",
-      "start_time": "Dec 14, 2026 4:30 AM"
+      "start_time": "Dec 15, 2026 4:30 AM"
     },
     {
       "name": "Copa Del Rey",
       "page": "https://roxiestreams.su/soccer",
-      "start_time": "Dec 14, 2026 10:00 AM"
+      "start_time": "Dec 15, 2026 10:00 AM"
     },
     {
       "name": "Carabao Cup (Semi Finals)",
       "page": "https://roxiestreams.su/soccer-streams-7",
-      "start_time": "Dec 14, 2026 12:00 PM"
+      "start_time": "Dec 15, 2026 12:00 PM"
     },
     {
       "name": "NCAA Bowls",
@@ -28,7 +28,7 @@
     {
       "name": "WWE NXT",
       "page": "https://roxiestreams.su/wwe-streams",
-      "start_time": "Dec 14, 2026 5:00 PM"
+      "start_time": "Dec 15, 2026 5:00 PM"
     }
   ],
   "events_by_sport": {
@@ -144,6 +144,29 @@
               "away": "Bradford"
             },
             "display_name": "Manchester City vs Bradford - Stream 3"
+          },
+          {
+            "label": "Stream 4 (ARAB)",
+            "url": "https://admin2.shadow-ran.online/test.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-7",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "test.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-7",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Manchester City vs Bradford",
+            "matchup": {
+              "home": "Manchester City",
+              "away": "Bradford"
+            },
+            "display_name": "Manchester City vs Bradford - Stream 4 (ARAB)"
           },
           {
             "label": "main.m3u8",
@@ -492,6 +515,29 @@
         "streams": [
           {
             "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/nba.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/nba-streams-1",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "nba.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/nba-streams-1",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nba",
+            "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
+            "matchup": {
+              "home": "San Antonio Spurs",
+              "away": "Cleveland Cavaliers"
+            },
+            "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
+          },
+          {
+            "label": "Stream 2",
             "url": "https://tedesco.shadow-ran.online/nba.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nba-streams-1",
@@ -511,7 +557,7 @@
               "home": "San Antonio Spurs",
               "away": "Cleveland Cavaliers"
             },
-            "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
+            "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 2"
           },
           {
             "label": "nba.m3u8",
@@ -535,63 +581,6 @@
               "away": "Cleveland Cavaliers"
             },
             "display_name": "San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Denver Nuggets vs Portland Trail Blazers",
-        "sport": "nba",
-        "matchup": {
-          "home": "Denver Nuggets",
-          "away": "Portland Trail Blazers"
-        },
-        "page": "https://roxiestreams.su/nba-streams-2",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nba-streams-2",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "nba2.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nba-streams-2",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Denver Nuggets vs Portland Trail Blazers",
-            "matchup": {
-              "home": "Denver Nuggets",
-              "away": "Portland Trail Blazers"
-            },
-            "display_name": "Denver Nuggets vs Portland Trail Blazers - Stream 1"
-          },
-          {
-            "label": "nba2.m3u8",
-            "url": "https://daffodil.shadow-ran.online/nba2.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nba-streams-2",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "nba2.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nba-streams-2",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nba",
-            "event_title": "Denver Nuggets vs Portland Trail Blazers",
-            "matchup": {
-              "home": "Denver Nuggets",
-              "away": "Portland Trail Blazers"
-            },
-            "display_name": "Denver Nuggets vs Portland Trail Blazers - nba2.m3u8"
           }
         ]
       }
@@ -680,11 +669,11 @@
     ],
     "nhl": [
       {
-        "title": "Florida Panthers vs Boston Bruins",
+        "title": "Washington Capitals vs Dallas Stars",
         "sport": "nhl",
         "matchup": {
-          "home": "Florida Panthers",
-          "away": "Boston Bruins"
+          "home": "Washington Capitals",
+          "away": "Dallas Stars"
         },
         "page": "https://roxiestreams.su/nhl-streams-1",
         "streams": [
@@ -704,12 +693,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Florida Panthers vs Boston Bruins",
+            "event_title": "Washington Capitals vs Dallas Stars",
             "matchup": {
-              "home": "Florida Panthers",
-              "away": "Boston Bruins"
+              "home": "Washington Capitals",
+              "away": "Dallas Stars"
             },
-            "display_name": "Florida Panthers vs Boston Bruins - Stream 1"
+            "display_name": "Washington Capitals vs Dallas Stars - Stream 1"
           },
           {
             "label": "nhl.m3u8",
@@ -727,12 +716,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Florida Panthers vs Boston Bruins",
+            "event_title": "Washington Capitals vs Dallas Stars",
             "matchup": {
-              "home": "Florida Panthers",
-              "away": "Boston Bruins"
+              "home": "Washington Capitals",
+              "away": "Dallas Stars"
             },
-            "display_name": "Florida Panthers vs Boston Bruins - nhl.m3u8"
+            "display_name": "Washington Capitals vs Dallas Stars - nhl.m3u8"
           }
         ]
       },
@@ -764,37 +753,6 @@
               "away": "Utah Mammoth"
             },
             "display_name": "New York Islanders vs Utah Mammoth"
-          }
-        ]
-      },
-      {
-        "title": "Washington Capitals vs Dallas Stars",
-        "sport": "nhl",
-        "matchup": {
-          "home": "Washington Capitals",
-          "away": "Dallas Stars"
-        },
-        "page": "https://roxiestreams.su/nhl-streams-11",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl11.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nhl-streams-11",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nhl-streams-11",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "Washington Capitals vs Dallas Stars",
-            "matchup": {
-              "home": "Washington Capitals",
-              "away": "Dallas Stars"
-            },
-            "display_name": "Washington Capitals vs Dallas Stars"
           }
         ]
       },
@@ -866,11 +824,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nhl3.m3u8",
+            "url": "https://tedesco.shadow-ran.online/nhl3.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nhl-streams-3",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "tedesco",
             "path": "nhl3.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nhl-streams-3",
@@ -1231,26 +1189,6 @@
             "display_name": "WWE NXT - Stream 1"
           },
           {
-            "label": "Stream 2",
-            "url": "https://admin.shadow-ran.online/wwe.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/wwe-streams",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "wwe.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/wwe-streams",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "fighting",
-            "event_title": "WWE NXT",
-            "matchup": null,
-            "display_name": "WWE NXT - Stream 2"
-          },
-          {
             "label": "wwe.m3u8",
             "url": "https://daffodil.shadow-ran.online/wwe.m3u8",
             "type": "m3u8",
@@ -1409,26 +1347,6 @@
             "event_title": "WWE NXT",
             "matchup": null,
             "display_name": "WWE NXT - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin.shadow-ran.online/wwe.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/wwe-streams",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "wwe.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/wwe-streams",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "wwe",
-            "event_title": "WWE NXT",
-            "matchup": null,
-            "display_name": "WWE NXT - Stream 2"
           },
           {
             "label": "wwe.m3u8",
@@ -1640,6 +1558,7 @@
         "Stream 1 (PC)",
         "Stream 2",
         "Stream 3",
+        "Stream 4 (ARAB)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2181,6 +2100,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2247,6 +2167,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2549,7 +2470,7 @@
         },
         {
           "label": "Washington Capitals vs Dallas Stars",
-          "url": "https://roxiestreams.su/nhl-streams-11"
+          "url": "https://roxiestreams.su/nhl-streams-1"
         },
         {
           "label": "Stream Request (Discord)",
@@ -2625,72 +2546,6 @@
     },
     "https://roxiestreams.su/nhl-streams-10": {
       "url": "https://roxiestreams.su/nhl-streams-10",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.su/nhl-streams-11": {
-      "url": "https://roxiestreams.su/nhl-streams-11",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -3370,7 +3225,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3800,6 +3654,29 @@
           "display_name": "Manchester City vs Bradford - Stream 3"
         },
         {
+          "label": "Stream 4 (ARAB)",
+          "url": "https://admin2.shadow-ran.online/test.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "test.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-7",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Manchester City vs Bradford",
+          "matchup": {
+            "home": "Manchester City",
+            "away": "Bradford"
+          },
+          "display_name": "Manchester City vs Bradford - Stream 4 (ARAB)"
+        },
+        {
           "label": "main.m3u8",
           "url": "https://daffodil.shadow-ran.online/main.m3u8",
           "type": "m3u8",
@@ -4092,6 +3969,29 @@
       "streams": [
         {
           "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/nba.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/nba-streams-1",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "nba.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/nba-streams-1",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nba",
+          "event_title": "San Antonio Spurs vs Cleveland Cavaliers",
+          "matchup": {
+            "home": "San Antonio Spurs",
+            "away": "Cleveland Cavaliers"
+          },
+          "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
+        },
+        {
+          "label": "Stream 2",
           "url": "https://tedesco.shadow-ran.online/nba.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nba-streams-1",
@@ -4111,7 +4011,7 @@
             "home": "San Antonio Spurs",
             "away": "Cleveland Cavaliers"
           },
-          "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 1"
+          "display_name": "San Antonio Spurs vs Cleveland Cavaliers - Stream 2"
         },
         {
           "label": "nba.m3u8",
@@ -4135,52 +4035,6 @@
             "away": "Cleveland Cavaliers"
           },
           "display_name": "San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/nba2.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nba-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "nba2.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nba-streams-2",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Denver Nuggets vs Portland Trail Blazers",
-          "matchup": {
-            "home": "Denver Nuggets",
-            "away": "Portland Trail Blazers"
-          },
-          "display_name": "Denver Nuggets vs Portland Trail Blazers - Stream 1"
-        },
-        {
-          "label": "nba2.m3u8",
-          "url": "https://daffodil.shadow-ran.online/nba2.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nba-streams-2",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "nba2.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nba-streams-2",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nba",
-          "event_title": "Denver Nuggets vs Portland Trail Blazers",
-          "matchup": {
-            "home": "Denver Nuggets",
-            "away": "Portland Trail Blazers"
-          },
-          "display_name": "Denver Nuggets vs Portland Trail Blazers - nba2.m3u8"
         }
       ]
     },
@@ -4266,7 +4120,6 @@
         "https://roxiestreams.su/nhl",
         "https://roxiestreams.su/nhl-streams-1",
         "https://roxiestreams.su/nhl-streams-10",
-        "https://roxiestreams.su/nhl-streams-11",
         "https://roxiestreams.su/nhl-streams-2",
         "https://roxiestreams.su/nhl-streams-3",
         "https://roxiestreams.su/nhl-streams-4",
@@ -4293,12 +4146,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Florida Panthers vs Boston Bruins",
+          "event_title": "Washington Capitals vs Dallas Stars",
           "matchup": {
-            "home": "Florida Panthers",
-            "away": "Boston Bruins"
+            "home": "Washington Capitals",
+            "away": "Dallas Stars"
           },
-          "display_name": "Florida Panthers vs Boston Bruins - Stream 1"
+          "display_name": "Washington Capitals vs Dallas Stars - Stream 1"
         },
         {
           "label": "nhl.m3u8",
@@ -4316,12 +4169,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Florida Panthers vs Boston Bruins",
+          "event_title": "Washington Capitals vs Dallas Stars",
           "matchup": {
-            "home": "Florida Panthers",
-            "away": "Boston Bruins"
+            "home": "Washington Capitals",
+            "away": "Dallas Stars"
           },
-          "display_name": "Florida Panthers vs Boston Bruins - nhl.m3u8"
+          "display_name": "Washington Capitals vs Dallas Stars - nhl.m3u8"
         },
         {
           "label": "Direct Link",
@@ -4342,26 +4195,6 @@
             "away": "Utah Mammoth"
           },
           "display_name": "New York Islanders vs Utah Mammoth"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl11.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nhl-streams-11",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nhl-streams-11",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "Washington Capitals vs Dallas Stars",
-          "matchup": {
-            "home": "Washington Capitals",
-            "away": "Dallas Stars"
-          },
-          "display_name": "Washington Capitals vs Dallas Stars"
         },
         {
           "label": "Stream 1",
@@ -4411,11 +4244,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nhl3.m3u8",
+          "url": "https://tedesco.shadow-ran.online/nhl3.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nhl-streams-3",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "tedesco",
           "path": "nhl3.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nhl-streams-3",
@@ -4708,26 +4541,6 @@
           "display_name": "WWE NXT - Stream 1"
         },
         {
-          "label": "Stream 2",
-          "url": "https://admin.shadow-ran.online/wwe.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/wwe-streams",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "wwe.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/wwe-streams",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "fighting",
-          "event_title": "WWE NXT",
-          "matchup": null,
-          "display_name": "WWE NXT - Stream 2"
-        },
-        {
           "label": "wwe.m3u8",
           "url": "https://daffodil.shadow-ran.online/wwe.m3u8",
           "type": "m3u8",
@@ -4881,26 +4694,6 @@
           "display_name": "WWE NXT - Stream 1"
         },
         {
-          "label": "Stream 2",
-          "url": "https://admin.shadow-ran.online/wwe.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/wwe-streams",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "wwe.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/wwe-streams",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "wwe",
-          "event_title": "WWE NXT",
-          "matchup": null,
-          "display_name": "WWE NXT - Stream 2"
-        },
-        {
           "label": "wwe.m3u8",
           "url": "https://daffodil.shadow-ran.online/wwe.m3u8",
           "type": "m3u8",
@@ -4923,7 +4716,7 @@
       ]
     }
   },
-  "stream_count": 51,
+  "stream_count": 48,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]

@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-15T13:32:43+00:00
+# RoxieStreams Playlist - generated 2026-12-16T06:50:18+00:00
 # Source: https://roxiestreams.su
 
 #EXTINF:-1 tvg-name="Al-Ahli vs Al Ittifaq - Stream 1" group-title="SOCCER - Al-Ahli vs Al Ittifaq",Al-Ahli vs Al Ittifaq - Stream 1
@@ -37,6 +37,15 @@ https://admin2.shadow-ran.online/main.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://tedesco.shadow-ran.online/foot.m3u8
+
+#EXTINF:-1 tvg-name="Manchester City vs Bradford - Stream 4 (ARAB)" group-title="SOCCER - Manchester City vs Bradford",Manchester City vs Bradford - Stream 4 (ARAB)
+#EXTGRP:SOCCER - Manchester City vs Bradford
+#EXTDESC:Manchester City vs Bradford
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/test.m3u8
 
 #EXTINF:-1 tvg-name="Manchester City vs Bradford - main.m3u8" group-title="SOCCER - Manchester City vs Bradford",Manchester City vs Bradford - main.m3u8
 #EXTGRP:SOCCER - Manchester City vs Bradford
@@ -153,6 +162,15 @@ https://daffodil.shadow-ran.online/cbssn.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/nba.m3u8
+
+#EXTINF:-1 tvg-name="San Antonio Spurs vs Cleveland Cavaliers - Stream 2" group-title="NBA - San Antonio Spurs vs Cleveland Cavaliers",San Antonio Spurs vs Cleveland Cavaliers - Stream 2
+#EXTGRP:NBA - San Antonio Spurs vs Cleveland Cavaliers
+#EXTDESC:San Antonio Spurs vs Cleveland Cavaliers
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://tedesco.shadow-ran.online/nba.m3u8
 
 #EXTINF:-1 tvg-name="San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8" group-title="NBA - San Antonio Spurs vs Cleveland Cavaliers",San Antonio Spurs vs Cleveland Cavaliers - nba.m3u8
@@ -163,24 +181,6 @@ https://tedesco.shadow-ran.online/nba.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nba.m3u8
-
-#EXTINF:-1 tvg-name="Denver Nuggets vs Portland Trail Blazers - Stream 1" group-title="NBA - Denver Nuggets vs Portland Trail Blazers",Denver Nuggets vs Portland Trail Blazers - Stream 1
-#EXTGRP:NBA - Denver Nuggets vs Portland Trail Blazers
-#EXTDESC:Denver Nuggets vs Portland Trail Blazers
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://tedesco.shadow-ran.online/nba2.m3u8
-
-#EXTINF:-1 tvg-name="Denver Nuggets vs Portland Trail Blazers - nba2.m3u8" group-title="NBA - Denver Nuggets vs Portland Trail Blazers",Denver Nuggets vs Portland Trail Blazers - nba2.m3u8
-#EXTGRP:NBA - Denver Nuggets vs Portland Trail Blazers
-#EXTDESC:Denver Nuggets vs Portland Trail Blazers
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nba2.m3u8
 
 #EXTINF:-1 tvg-name="Buffalo vs North Texas - Stream 1" group-title="NFL - Buffalo vs North Texas",Buffalo vs North Texas - Stream 1
 #EXTGRP:NFL - Buffalo vs North Texas
@@ -209,18 +209,18 @@ https://admin2.shadow-ran.online/ncaa.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/ncaa.m3u8
 
-#EXTINF:-1 tvg-name="Florida Panthers vs Boston Bruins - Stream 1" group-title="NHL - Florida Panthers vs Boston Bruins",Florida Panthers vs Boston Bruins - Stream 1
-#EXTGRP:NHL - Florida Panthers vs Boston Bruins
-#EXTDESC:Florida Panthers vs Boston Bruins
+#EXTINF:-1 tvg-name="Washington Capitals vs Dallas Stars - Stream 1" group-title="NHL - Washington Capitals vs Dallas Stars",Washington Capitals vs Dallas Stars - Stream 1
+#EXTGRP:NHL - Washington Capitals vs Dallas Stars
+#EXTDESC:Washington Capitals vs Dallas Stars
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://tedesco.shadow-ran.online/nhl.m3u8
 
-#EXTINF:-1 tvg-name="Florida Panthers vs Boston Bruins - nhl.m3u8" group-title="NHL - Florida Panthers vs Boston Bruins",Florida Panthers vs Boston Bruins - nhl.m3u8
-#EXTGRP:NHL - Florida Panthers vs Boston Bruins
-#EXTDESC:Florida Panthers vs Boston Bruins
+#EXTINF:-1 tvg-name="Washington Capitals vs Dallas Stars - nhl.m3u8" group-title="NHL - Washington Capitals vs Dallas Stars",Washington Capitals vs Dallas Stars - nhl.m3u8
+#EXTGRP:NHL - Washington Capitals vs Dallas Stars
+#EXTDESC:Washington Capitals vs Dallas Stars
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
@@ -235,15 +235,6 @@ https://daffodil.shadow-ran.online/nhl.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-10","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.formaturamaxi.com.br/nhl10.m3u8
-
-#EXTINF:-1 tvg-name="Washington Capitals vs Dallas Stars" group-title="NHL - Washington Capitals vs Dallas Stars",Washington Capitals vs Dallas Stars
-#EXTGRP:NHL - Washington Capitals vs Dallas Stars
-#EXTDESC:Washington Capitals vs Dallas Stars
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-11","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.formaturamaxi.com.br/nhl11.m3u8
 
 #EXTINF:-1 tvg-name="Calgary Flames vs Buffalo Sabres - Stream 1" group-title="NHL - Calgary Flames vs Buffalo Sabres",Calgary Flames vs Buffalo Sabres - Stream 1
 #EXTGRP:NHL - Calgary Flames vs Buffalo Sabres
@@ -270,7 +261,7 @@ https://daffodil.shadow-ran.online/nhl2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nhl3.m3u8
+https://tedesco.shadow-ran.online/nhl3.m3u8
 
 #EXTINF:-1 tvg-name="New York Rangers vs New Jersey Devils - nhl3.m3u8" group-title="NHL - New York Rangers vs New Jersey Devils",New York Rangers vs New Jersey Devils - nhl3.m3u8
 #EXTGRP:NHL - New York Rangers vs New Jersey Devils
@@ -380,15 +371,6 @@ https://admin2.formaturamaxi.com.br/nhl9.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/wwe.m3u8
 
-#EXTINF:-1 tvg-name="WWE NXT - Stream 2" group-title="FIGHTING - WWE NXT",WWE NXT - Stream 2
-#EXTGRP:FIGHTING - WWE NXT
-#EXTDESC:WWE NXT
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fwwe-streams&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/wwe.m3u8
-
 #EXTINF:-1 tvg-name="WWE NXT - wwe.m3u8" group-title="FIGHTING - WWE NXT",WWE NXT - wwe.m3u8
 #EXTGRP:FIGHTING - WWE NXT
 #EXTDESC:WWE NXT
@@ -442,15 +424,6 @@ https://daffodil.shadow-ran.online/darts.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fwwe-streams&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/wwe.m3u8
-
-#EXTINF:-1 tvg-name="WWE NXT - Stream 2" group-title="WWE - WWE NXT",WWE NXT - Stream 2
-#EXTGRP:WWE - WWE NXT
-#EXTDESC:WWE NXT
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fwwe-streams&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/wwe.m3u8
 
 #EXTINF:-1 tvg-name="WWE NXT - wwe.m3u8" group-title="WWE - WWE NXT",WWE NXT - wwe.m3u8
 #EXTGRP:WWE - WWE NXT
