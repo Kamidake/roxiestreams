@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-16T17:39:47+00:00
+# RoxieStreams Playlist - generated 2026-12-16T23:37:51+00:00
 # Source: https://roxiestreams.su
 
 #EXTINF:-1 tvg-name="Al Nassr vs Al-Fayha - Stream 1" group-title="SOCCER - Al Nassr vs Al-Fayha",Al Nassr vs Al-Fayha - Stream 1
@@ -27,7 +27,7 @@ https://daffodil.shadow-ran.online/fs2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/beines.m3u8
+https://tedesco.shadow-ran.online/beines.m3u8
 
 #EXTINF:-1 tvg-name="Sporting CP vs Atlético CP - Stream 3 (EN)" group-title="SOCCER - Sporting CP vs Atlético CP",Sporting CP vs Atlético CP - Stream 3 (EN)
 #EXTGRP:SOCCER - Sporting CP vs Atlético CP
@@ -146,27 +146,27 @@ https://admin2.shadow-ran.online/prem2.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/prem2.m3u8
 
-#EXTINF:-1 tvg-name="Washington Wizards vs Boston Celtics - Stream 1" group-title="NBA - Washington Wizards vs Boston Celtics",Washington Wizards vs Boston Celtics - Stream 1
-#EXTGRP:NBA - Washington Wizards vs Boston Celtics
-#EXTDESC:Washington Wizards vs Boston Celtics
+#EXTINF:-1 tvg-name="Los Angeles Lakers vs Minnesota Timberwolves - Stream 1" group-title="NBA - Los Angeles Lakers vs Minnesota Timberwolves",Los Angeles Lakers vs Minnesota Timberwolves - Stream 1
+#EXTGRP:NBA - Los Angeles Lakers vs Minnesota Timberwolves
+#EXTDESC:Los Angeles Lakers vs Minnesota Timberwolves
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/nba.m3u8
 
-#EXTINF:-1 tvg-name="Washington Wizards vs Boston Celtics - Stream 2" group-title="NBA - Washington Wizards vs Boston Celtics",Washington Wizards vs Boston Celtics - Stream 2
-#EXTGRP:NBA - Washington Wizards vs Boston Celtics
-#EXTDESC:Washington Wizards vs Boston Celtics
+#EXTINF:-1 tvg-name="Los Angeles Lakers vs Minnesota Timberwolves - Stream 2" group-title="NBA - Los Angeles Lakers vs Minnesota Timberwolves",Los Angeles Lakers vs Minnesota Timberwolves - Stream 2
+#EXTGRP:NBA - Los Angeles Lakers vs Minnesota Timberwolves
+#EXTDESC:Los Angeles Lakers vs Minnesota Timberwolves
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://tedesco.shadow-ran.online/nba.m3u8
 
-#EXTINF:-1 tvg-name="Washington Wizards vs Boston Celtics - nba.m3u8" group-title="NBA - Washington Wizards vs Boston Celtics",Washington Wizards vs Boston Celtics - nba.m3u8
-#EXTGRP:NBA - Washington Wizards vs Boston Celtics
-#EXTDESC:Washington Wizards vs Boston Celtics
+#EXTINF:-1 tvg-name="Los Angeles Lakers vs Minnesota Timberwolves - nba.m3u8" group-title="NBA - Los Angeles Lakers vs Minnesota Timberwolves",Los Angeles Lakers vs Minnesota Timberwolves - nba.m3u8
+#EXTGRP:NBA - Los Angeles Lakers vs Minnesota Timberwolves
+#EXTDESC:Los Angeles Lakers vs Minnesota Timberwolves
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
@@ -226,24 +226,6 @@ https://tedesco.shadow-ran.online/nba12.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-12","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nba12.m3u8
-
-#EXTINF:-1 tvg-name="Los Angeles Lakers vs Minnesota Timberwolves - Stream 1" group-title="NBA - Los Angeles Lakers vs Minnesota Timberwolves",Los Angeles Lakers vs Minnesota Timberwolves - Stream 1
-#EXTGRP:NBA - Los Angeles Lakers vs Minnesota Timberwolves
-#EXTDESC:Los Angeles Lakers vs Minnesota Timberwolves
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-13&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-13","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nba13.m3u8
-
-#EXTINF:-1 tvg-name="Los Angeles Lakers vs Minnesota Timberwolves - nba13.m3u8" group-title="NBA - Los Angeles Lakers vs Minnesota Timberwolves",Los Angeles Lakers vs Minnesota Timberwolves - nba13.m3u8
-#EXTGRP:NBA - Los Angeles Lakers vs Minnesota Timberwolves
-#EXTDESC:Los Angeles Lakers vs Minnesota Timberwolves
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnba-streams-13&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-13","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nba13.m3u8
 
 #EXTINF:-1 tvg-name="Phoenix Suns vs Detroit Pistons - Stream 1" group-title="NBA - Phoenix Suns vs Detroit Pistons",Phoenix Suns vs Detroit Pistons - Stream 1
 #EXTGRP:NBA - Phoenix Suns vs Detroit Pistons
@@ -398,18 +380,18 @@ https://admin2.shadow-ran.online/ncaa.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/ncaa.m3u8
 
-#EXTINF:-1 tvg-name="New York Rangers vs Philadelphia Flyers - Stream 1" group-title="NHL - New York Rangers vs Philadelphia Flyers",New York Rangers vs Philadelphia Flyers - Stream 1
-#EXTGRP:NHL - New York Rangers vs Philadelphia Flyers
-#EXTDESC:New York Rangers vs Philadelphia Flyers
+#EXTINF:-1 tvg-name="San Jose Sharks vs Vegas Golden Knights - Stream 1" group-title="NHL - San Jose Sharks vs Vegas Golden Knights",San Jose Sharks vs Vegas Golden Knights - Stream 1
+#EXTGRP:NHL - San Jose Sharks vs Vegas Golden Knights
+#EXTDESC:San Jose Sharks vs Vegas Golden Knights
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://tedesco.shadow-ran.online/nhl.m3u8
 
-#EXTINF:-1 tvg-name="New York Rangers vs Philadelphia Flyers - nhl.m3u8" group-title="NHL - New York Rangers vs Philadelphia Flyers",New York Rangers vs Philadelphia Flyers - nhl.m3u8
-#EXTGRP:NHL - New York Rangers vs Philadelphia Flyers
-#EXTDESC:New York Rangers vs Philadelphia Flyers
+#EXTINF:-1 tvg-name="San Jose Sharks vs Vegas Golden Knights - nhl.m3u8" group-title="NHL - San Jose Sharks vs Vegas Golden Knights",San Jose Sharks vs Vegas Golden Knights - nhl.m3u8
+#EXTGRP:NHL - San Jose Sharks vs Vegas Golden Knights
+#EXTDESC:San Jose Sharks vs Vegas Golden Knights
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
@@ -452,23 +434,23 @@ https://tedesco.shadow-ran.online/nhl3.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nhl3.m3u8
 
-#EXTINF:-1 tvg-name="San Jose Sharks vs Vegas Golden Knights - Stream 1" group-title="NHL - San Jose Sharks vs Vegas Golden Knights",San Jose Sharks vs Vegas Golden Knights - Stream 1
-#EXTGRP:NHL - San Jose Sharks vs Vegas Golden Knights
-#EXTDESC:San Jose Sharks vs Vegas Golden Knights
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-4
+#EXTINF:-1 tvg-name="WWE Worlds Collide: Doomsday - Stream 1" group-title="FIGHTING - WWE Worlds Collide: Doomsday",WWE Worlds Collide: Doomsday - Stream 1
+#EXTGRP:FIGHTING - WWE Worlds Collide: Doomsday
+#EXTDESC:WWE Worlds Collide: Doomsday
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/nhl4.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fwwe-streams&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/wwe.m3u8
 
-#EXTINF:-1 tvg-name="San Jose Sharks vs Vegas Golden Knights - nhl4.m3u8" group-title="NHL - San Jose Sharks vs Vegas Golden Knights",San Jose Sharks vs Vegas Golden Knights - nhl4.m3u8
-#EXTGRP:NHL - San Jose Sharks vs Vegas Golden Knights
-#EXTDESC:San Jose Sharks vs Vegas Golden Knights
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-4
+#EXTINF:-1 tvg-name="WWE Worlds Collide: Doomsday - wwe.m3u8" group-title="FIGHTING - WWE Worlds Collide: Doomsday",WWE Worlds Collide: Doomsday - wwe.m3u8
+#EXTGRP:FIGHTING - WWE Worlds Collide: Doomsday
+#EXTDESC:WWE Worlds Collide: Doomsday
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fnhl-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/nhl-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/nhl4.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fwwe-streams&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/wwe-streams","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/wwe.m3u8
 
 #EXTINF:-1 tvg-name="AEW - Stream 1" group-title="AEW - AEW",AEW - Stream 1
 #EXTGRP:AEW - AEW
