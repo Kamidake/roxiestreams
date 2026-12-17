@@ -1,39 +1,29 @@
 {
-  "scraped_at": "2026-12-17T10:40:42+00:00",
+  "scraped_at": "2026-12-17T16:59:34+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
   ],
   "events": [
     {
-      "name": "World Darts - Day 6",
+      "name": "World Darts - Day 7",
       "page": "https://roxiestreams.su/darts",
-      "start_time": "Dec 16, 2026 4:30 AM"
+      "start_time": "Dec 17, 2026 4:30 AM"
     },
     {
-      "name": "PSG vs Sundowns (Final)",
-      "page": "https://roxiestreams.su/soccer-streams-2",
-      "start_time": "Dec 16, 2026 8:00 AM"
-    },
-    {
-      "name": "Carabao Cup (Semi Finals)",
+      "name": "UEFA Europa League",
       "page": "https://roxiestreams.su/soccer",
-      "start_time": "Dec 16, 2026 12:00 PM"
+      "start_time": "Dec 17, 2026 12:00 PM"
     },
     {
-      "name": "NCAA Bowl",
-      "page": "https://roxiestreams.su/ncaa-streams-1",
-      "start_time": "Dec 16, 2026 4:30 PM"
+      "name": "Carabao Cup (Quarter Finals)",
+      "page": "https://roxiestreams.su/soccer-streams-7",
+      "start_time": "Dec 17, 2026 12:00 PM"
     },
     {
-      "name": "AEW",
-      "page": "https://roxiestreams.su/aew",
-      "start_time": "Dec 16, 2026 5:00 PM"
-    },
-    {
-      "name": "WWE Worlds Collide: Doomsday",
-      "page": "https://roxiestreams.su/wwe-streams",
-      "start_time": "Dec 16, 2026 5:00 PM"
+      "name": "NFL (TNF)",
+      "page": "https://roxiestreams.su/nfl",
+      "start_time": "Dec 17, 2026 4:30 PM"
     }
   ],
   "events_by_sport": {
@@ -96,82 +86,82 @@
         ]
       },
       {
-        "title": "União De Leiria vs Porto",
+        "title": "Fleetwood Town vs Everton",
         "sport": "soccer",
         "matchup": {
-          "home": "União De Leiria",
-          "away": "Porto"
+          "home": "Fleetwood Town",
+          "away": "Everton"
         },
-        "page": "https://roxiestreams.su/soccer-streams-2",
+        "page": "https://roxiestreams.su/soccer-streams-7",
         "streams": [
           {
-            "label": "Stream 2 (ES)",
-            "url": "https://admin.shadow-ran.online/beines.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/golazo.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "source_page": "https://roxiestreams.su/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "beines.m3u8",
+            "subdomain": "admin2",
+            "path": "golazo.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Referer": "https://roxiestreams.su/soccer-streams-7",
               "Origin": "https://roxiestreams.su",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "União De Leiria vs Porto",
+            "event_title": "Fleetwood Town vs Everton",
             "matchup": {
-              "home": "União De Leiria",
-              "away": "Porto"
+              "home": "Fleetwood Town",
+              "away": "Everton"
             },
-            "display_name": "União De Leiria vs Porto - Stream 2 (ES)"
+            "display_name": "Fleetwood Town vs Everton - Stream 2"
           },
           {
-            "label": "Stream 3 (EN)",
-            "url": "https://admin.shadow-ran.online/bein.m3u8",
+            "label": "Stream 3",
+            "url": "https://admin2.shadow-ran.online/main.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "source_page": "https://roxiestreams.su/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "bein.m3u8",
+            "subdomain": "admin2",
+            "path": "main.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Referer": "https://roxiestreams.su/soccer-streams-7",
               "Origin": "https://roxiestreams.su",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "União De Leiria vs Porto",
+            "event_title": "Fleetwood Town vs Everton",
             "matchup": {
-              "home": "União De Leiria",
-              "away": "Porto"
+              "home": "Fleetwood Town",
+              "away": "Everton"
             },
-            "display_name": "União De Leiria vs Porto - Stream 3 (EN)"
+            "display_name": "Fleetwood Town vs Everton - Stream 3"
           },
           {
-            "label": "beines.m3u8",
-            "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+            "label": "golazo.m3u8",
+            "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
             "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "source_page": "https://roxiestreams.su/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "beines.m3u8",
+            "path": "golazo.m3u8",
             "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Referer": "https://roxiestreams.su/soccer-streams-7",
               "Origin": "https://roxiestreams.su",
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
               "Accept": "*/*"
             },
             "drm_keys": null,
             "sport": "soccer",
-            "event_title": "União De Leiria vs Porto",
+            "event_title": "Fleetwood Town vs Everton",
             "matchup": {
-              "home": "União De Leiria",
-              "away": "Porto"
+              "home": "Fleetwood Town",
+              "away": "Everton"
             },
-            "display_name": "União De Leiria vs Porto - beines.m3u8"
+            "display_name": "Fleetwood Town vs Everton - golazo.m3u8"
           }
         ]
       },
@@ -260,6 +250,86 @@
               "away": "Tondela"
             },
             "display_name": "Benfica vs Tondela"
+          }
+        ]
+      },
+      {
+        "title": "União De Leiria vs Porto",
+        "sport": "soccer",
+        "matchup": {
+          "home": "União De Leiria",
+          "away": "Porto"
+        },
+        "page": "https://roxiestreams.su/soccer-streams-2",
+        "streams": [
+          {
+            "label": "Stream 2 (ES)",
+            "url": "https://admin.shadow-ran.online/beines.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin",
+            "path": "beines.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "União De Leiria vs Porto",
+            "matchup": {
+              "home": "União De Leiria",
+              "away": "Porto"
+            },
+            "display_name": "União De Leiria vs Porto - Stream 2 (ES)"
+          },
+          {
+            "label": "Stream 3 (EN)",
+            "url": "https://admin.shadow-ran.online/bein.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin",
+            "path": "bein.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "União De Leiria vs Porto",
+            "matchup": {
+              "home": "União De Leiria",
+              "away": "Porto"
+            },
+            "display_name": "União De Leiria vs Porto - Stream 3 (EN)"
+          },
+          {
+            "label": "beines.m3u8",
+            "url": "https://daffodil.shadow-ran.online/beines.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "beines.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "União De Leiria vs Porto",
+            "matchup": {
+              "home": "União De Leiria",
+              "away": "Porto"
+            },
+            "display_name": "União De Leiria vs Porto - beines.m3u8"
           }
         ]
       },
@@ -511,86 +581,6 @@
               "away": "Panathinaikos"
             },
             "display_name": "Brighton vs Panathinaikos - tnt.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Fleetwood Town vs Everton",
-        "sport": "soccer",
-        "matchup": {
-          "home": "Fleetwood Town",
-          "away": "Everton"
-        },
-        "page": "https://roxiestreams.su/soccer-streams-7",
-        "streams": [
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/golazo.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "golazo.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-7",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Fleetwood Town vs Everton",
-            "matchup": {
-              "home": "Fleetwood Town",
-              "away": "Everton"
-            },
-            "display_name": "Fleetwood Town vs Everton - Stream 2"
-          },
-          {
-            "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/main.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "main.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-7",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Fleetwood Town vs Everton",
-            "matchup": {
-              "home": "Fleetwood Town",
-              "away": "Everton"
-            },
-            "display_name": "Fleetwood Town vs Everton - Stream 3"
-          },
-          {
-            "label": "golazo.m3u8",
-            "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "golazo.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-7",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Fleetwood Town vs Everton",
-            "matchup": {
-              "home": "Fleetwood Town",
-              "away": "Everton"
-            },
-            "display_name": "Fleetwood Town vs Everton - golazo.m3u8"
           }
         ]
       },
@@ -1567,7 +1557,7 @@
     "motorsports": [],
     "aew": [
       {
-        "title": "AEW",
+        "title": "Stream 1",
         "sport": "aew",
         "matchup": null,
         "page": "https://roxiestreams.su/aew",
@@ -1588,10 +1578,18 @@
             },
             "drm_keys": null,
             "sport": "aew",
-            "event_title": "AEW",
+            "event_title": "Stream 1",
             "matchup": null,
-            "display_name": "AEW - Stream 1"
-          },
+            "display_name": "Stream 1"
+          }
+        ]
+      },
+      {
+        "title": "aew.m3u8",
+        "sport": "aew",
+        "matchup": null,
+        "page": "https://roxiestreams.su/aew",
+        "streams": [
           {
             "label": "aew.m3u8",
             "url": "https://daffodil.shadow-ran.online/aew.m3u8",
@@ -1608,9 +1606,9 @@
             },
             "drm_keys": null,
             "sport": "aew",
-            "event_title": "AEW",
+            "event_title": "aew.m3u8",
             "matchup": null,
-            "display_name": "AEW - aew.m3u8"
+            "display_name": "aew.m3u8"
           }
         ]
       }
@@ -1644,7 +1642,7 @@
     ],
     "darts": [
       {
-        "title": "World Darts - Day 6",
+        "title": "World Darts - Day 7",
         "sport": "darts",
         "matchup": null,
         "page": "https://roxiestreams.su/darts",
@@ -1665,9 +1663,9 @@
             },
             "drm_keys": null,
             "sport": "darts",
-            "event_title": "World Darts - Day 6",
+            "event_title": "World Darts - Day 7",
             "matchup": null,
-            "display_name": "World Darts - Day 6 - Stream 1"
+            "display_name": "World Darts - Day 7 - Stream 1"
           },
           {
             "label": "darts.m3u8",
@@ -1685,129 +1683,9 @@
             },
             "drm_keys": null,
             "sport": "darts",
-            "event_title": "World Darts - Day 6",
+            "event_title": "World Darts - Day 7",
             "matchup": null,
-            "display_name": "World Darts - Day 6 - darts.m3u8"
-          }
-        ]
-      }
-    ],
-    "ncaa": [
-      {
-        "title": "NCAA Bowl",
-        "sport": "ncaa",
-        "matchup": null,
-        "page": "https://roxiestreams.su/ncaa-streams-1",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://tedesco.shadow-ran.online/ncaa.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/ncaa-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "tedesco",
-            "path": "ncaa.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/ncaa-streams-1",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "ncaa",
-            "event_title": "NCAA Bowl",
-            "matchup": null,
-            "display_name": "NCAA Bowl - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin.shadow-ran.online/ncaa.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/ncaa-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "ncaa.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/ncaa-streams-1",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "ncaa",
-            "event_title": "NCAA Bowl",
-            "matchup": null,
-            "display_name": "NCAA Bowl - Stream 2"
-          },
-          {
-            "label": "ncaa.m3u8",
-            "url": "https://daffodil.shadow-ran.online/ncaa.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/ncaa-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "ncaa.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/ncaa-streams-1",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "ncaa",
-            "event_title": "NCAA Bowl",
-            "matchup": null,
-            "display_name": "NCAA Bowl - ncaa.m3u8"
-          }
-        ]
-      }
-    ],
-    "wwe": [
-      {
-        "title": "WWE Smackdown",
-        "sport": "wwe",
-        "matchup": null,
-        "page": "https://roxiestreams.su/wwe-streams",
-        "streams": [
-          {
-            "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/wwe.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/wwe-streams",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "wwe.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/wwe-streams",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "wwe",
-            "event_title": "WWE Smackdown",
-            "matchup": null,
-            "display_name": "WWE Smackdown - Stream 1"
-          },
-          {
-            "label": "wwe.m3u8",
-            "url": "https://daffodil.shadow-ran.online/wwe.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/wwe-streams",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "daffodil",
-            "path": "wwe.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/wwe-streams",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "wwe",
-            "event_title": "WWE Smackdown",
-            "matchup": null,
-            "display_name": "WWE Smackdown - wwe.m3u8"
+            "display_name": "World Darts - Day 7 - darts.m3u8"
           }
         ]
       }
@@ -2001,8 +1879,8 @@
         }
       ]
     },
-    "https://roxiestreams.su/soccer-streams-2": {
-      "url": "https://roxiestreams.su/soccer-streams-2",
+    "https://roxiestreams.su/soccer-streams-7": {
+      "url": "https://roxiestreams.su/soccer-streams-7",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -2016,9 +1894,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1 (PC EN)",
-        "Stream 2 (ES)",
-        "Stream 3 (EN)",
+        "Stream 1 (PC)",
+        "Stream 2",
+        "Stream 3",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2151,6 +2029,74 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.su/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.su/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.su/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.su/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.su/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.su/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.su/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.su/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.su/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.su/soccer-streams-2": {
+      "url": "https://roxiestreams.su/soccer-streams-2",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1 (PC EN)",
+        "Stream 2 (ES)",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2402,74 +2348,6 @@
     },
     "https://roxiestreams.su/soccer-streams-6": {
       "url": "https://roxiestreams.su/soccer-streams-6",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1 (PC)",
-        "Stream 2",
-        "Stream 3",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.su/soccer-streams-7": {
-      "url": "https://roxiestreams.su/soccer-streams-7",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -4270,73 +4148,6 @@
           "url": "https://discord.gg/DT9g7K3ZSM"
         }
       ]
-    },
-    "https://roxiestreams.su/ncaa-streams-1": {
-      "url": "https://roxiestreams.su/ncaa-streams-1",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Stream 2",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
     }
   },
   "sports": {
@@ -4344,14 +4155,14 @@
       "pages": [
         "https://roxiestreams.su/soccer",
         "https://roxiestreams.su/soccer-streams-1",
-        "https://roxiestreams.su/soccer-streams-2",
+        "https://roxiestreams.su/soccer-streams-7",
         "https://roxiestreams.su/soccer-streams-10",
         "https://roxiestreams.su/soccer-streams-11",
+        "https://roxiestreams.su/soccer-streams-2",
         "https://roxiestreams.su/soccer-streams-3",
         "https://roxiestreams.su/soccer-streams-4",
         "https://roxiestreams.su/soccer-streams-5",
         "https://roxiestreams.su/soccer-streams-6",
-        "https://roxiestreams.su/soccer-streams-7",
         "https://roxiestreams.su/soccer-streams-8",
         "https://roxiestreams.su/soccer-streams-9"
       ],
@@ -4401,6 +4212,141 @@
             "away": "Abha"
           },
           "display_name": "Al Hilal vs Abha - fsp.m3u8"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/golazo.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "golazo.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-7",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Fleetwood Town vs Everton",
+          "matchup": {
+            "home": "Fleetwood Town",
+            "away": "Everton"
+          },
+          "display_name": "Fleetwood Town vs Everton - Stream 2"
+        },
+        {
+          "label": "Stream 3",
+          "url": "https://admin2.shadow-ran.online/main.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "main.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-7",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Fleetwood Town vs Everton",
+          "matchup": {
+            "home": "Fleetwood Town",
+            "away": "Everton"
+          },
+          "display_name": "Fleetwood Town vs Everton - Stream 3"
+        },
+        {
+          "label": "golazo.m3u8",
+          "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-7",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "golazo.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-7",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Fleetwood Town vs Everton",
+          "matchup": {
+            "home": "Fleetwood Town",
+            "away": "Everton"
+          },
+          "display_name": "Fleetwood Town vs Everton - golazo.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/foot.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-10",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "foot.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-10",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Crewe Alexandra vs Salford City",
+          "matchup": {
+            "home": "Crewe Alexandra",
+            "away": "Salford City"
+          },
+          "display_name": "Crewe Alexandra vs Salford City - Stream 1"
+        },
+        {
+          "label": "foot.m3u8",
+          "url": "https://daffodil.shadow-ran.online/foot.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-10",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "foot.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-10",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Crewe Alexandra vs Salford City",
+          "matchup": {
+            "home": "Crewe Alexandra",
+            "away": "Salford City"
+          },
+          "display_name": "Crewe Alexandra vs Salford City - foot.m3u8"
+        },
+        {
+          "label": "Direct Link",
+          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-11",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-11",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Benfica vs Tondela",
+          "matchup": {
+            "home": "Benfica",
+            "away": "Tondela"
+          },
+          "display_name": "Benfica vs Tondela"
         },
         {
           "label": "Stream 2 (ES)",
@@ -4470,72 +4416,6 @@
             "away": "Porto"
           },
           "display_name": "União De Leiria vs Porto - beines.m3u8"
-        },
-        {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/foot.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "foot.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-10",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Crewe Alexandra vs Salford City",
-          "matchup": {
-            "home": "Crewe Alexandra",
-            "away": "Salford City"
-          },
-          "display_name": "Crewe Alexandra vs Salford City - Stream 1"
-        },
-        {
-          "label": "foot.m3u8",
-          "url": "https://daffodil.shadow-ran.online/foot.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-10",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "foot.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-10",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Crewe Alexandra vs Salford City",
-          "matchup": {
-            "home": "Crewe Alexandra",
-            "away": "Salford City"
-          },
-          "display_name": "Crewe Alexandra vs Salford City - foot.m3u8"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-11",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-11",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Benfica vs Tondela",
-          "matchup": {
-            "home": "Benfica",
-            "away": "Tondela"
-          },
-          "display_name": "Benfica vs Tondela"
         },
         {
           "label": "Stream 1",
@@ -4743,75 +4623,6 @@
             "away": "Panathinaikos"
           },
           "display_name": "Brighton vs Panathinaikos - tnt.m3u8"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-7",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Fleetwood Town vs Everton",
-          "matchup": {
-            "home": "Fleetwood Town",
-            "away": "Everton"
-          },
-          "display_name": "Fleetwood Town vs Everton - Stream 2"
-        },
-        {
-          "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/main.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "main.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-7",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Fleetwood Town vs Everton",
-          "matchup": {
-            "home": "Fleetwood Town",
-            "away": "Everton"
-          },
-          "display_name": "Fleetwood Town vs Everton - Stream 3"
-        },
-        {
-          "label": "golazo.m3u8",
-          "url": "https://daffodil.shadow-ran.online/golazo.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "golazo.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-7",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Fleetwood Town vs Everton",
-          "matchup": {
-            "home": "Fleetwood Town",
-            "away": "Everton"
-          },
-          "display_name": "Fleetwood Town vs Everton - golazo.m3u8"
         },
         {
           "label": "Stream 2 (ES)",
@@ -5680,9 +5491,9 @@
           },
           "drm_keys": null,
           "sport": "aew",
-          "event_title": "AEW",
+          "event_title": "Stream 1",
           "matchup": null,
-          "display_name": "AEW - Stream 1"
+          "display_name": "Stream 1"
         },
         {
           "label": "aew.m3u8",
@@ -5700,9 +5511,9 @@
           },
           "drm_keys": null,
           "sport": "aew",
-          "event_title": "AEW",
+          "event_title": "aew.m3u8",
           "matchup": null,
-          "display_name": "AEW - aew.m3u8"
+          "display_name": "aew.m3u8"
         }
       ]
     },
@@ -5751,9 +5562,9 @@
           },
           "drm_keys": null,
           "sport": "darts",
-          "event_title": "World Darts - Day 6",
+          "event_title": "World Darts - Day 7",
           "matchup": null,
-          "display_name": "World Darts - Day 6 - Stream 1"
+          "display_name": "World Darts - Day 7 - Stream 1"
         },
         {
           "label": "darts.m3u8",
@@ -5771,128 +5582,14 @@
           },
           "drm_keys": null,
           "sport": "darts",
-          "event_title": "World Darts - Day 6",
+          "event_title": "World Darts - Day 7",
           "matchup": null,
-          "display_name": "World Darts - Day 6 - darts.m3u8"
-        }
-      ]
-    },
-    "ncaa": {
-      "pages": [
-        "https://roxiestreams.su/ncaa-streams-1"
-      ],
-      "streams": [
-        {
-          "label": "Stream 1",
-          "url": "https://tedesco.shadow-ran.online/ncaa.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/ncaa-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "tedesco",
-          "path": "ncaa.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/ncaa-streams-1",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "ncaa",
-          "event_title": "NCAA Bowl",
-          "matchup": null,
-          "display_name": "NCAA Bowl - Stream 1"
-        },
-        {
-          "label": "Stream 2",
-          "url": "https://admin.shadow-ran.online/ncaa.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/ncaa-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "ncaa.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/ncaa-streams-1",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "ncaa",
-          "event_title": "NCAA Bowl",
-          "matchup": null,
-          "display_name": "NCAA Bowl - Stream 2"
-        },
-        {
-          "label": "ncaa.m3u8",
-          "url": "https://daffodil.shadow-ran.online/ncaa.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/ncaa-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "ncaa.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/ncaa-streams-1",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "ncaa",
-          "event_title": "NCAA Bowl",
-          "matchup": null,
-          "display_name": "NCAA Bowl - ncaa.m3u8"
-        }
-      ]
-    },
-    "wwe": {
-      "pages": [
-        "https://roxiestreams.su/wwe-streams"
-      ],
-      "streams": [
-        {
-          "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/wwe.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/wwe-streams",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "wwe.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/wwe-streams",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "wwe",
-          "event_title": "WWE Smackdown",
-          "matchup": null,
-          "display_name": "WWE Smackdown - Stream 1"
-        },
-        {
-          "label": "wwe.m3u8",
-          "url": "https://daffodil.shadow-ran.online/wwe.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/wwe-streams",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "daffodil",
-          "path": "wwe.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/wwe-streams",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "wwe",
-          "event_title": "WWE Smackdown",
-          "matchup": null,
-          "display_name": "WWE Smackdown - wwe.m3u8"
+          "display_name": "World Darts - Day 7 - darts.m3u8"
         }
       ]
     }
   },
-  "stream_count": 65,
+  "stream_count": 60,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
