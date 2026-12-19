@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T21:15:04+00:00",
+  "scraped_at": "2026-12-19T00:44:40+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -113,13 +113,13 @@
         "page": "https://roxiestreams.su/soccer-streams-8",
         "streams": [
           {
-            "label": "Stream 2 (ES)",
-            "url": "https://admin2.shadow-ran.online/dep.m3u8",
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/tsn.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-8",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "dep.m3u8",
+            "path": "tsn.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-8",
               "Origin": "https://roxiestreams.su",
@@ -133,39 +133,16 @@
               "home": "Vancouver Whitecaps",
               "away": "New England"
             },
-            "display_name": "Vancouver Whitecaps vs New England - Stream 2 (ES)"
+            "display_name": "Vancouver Whitecaps vs New England - Stream 2"
           },
           {
-            "label": "Stream 3 (EN)",
-            "url": "https://admin2.shadow-ran.online/prem.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-8",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "prem.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-8",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Vancouver Whitecaps vs New England",
-            "matchup": {
-              "home": "Vancouver Whitecaps",
-              "away": "New England"
-            },
-            "display_name": "Vancouver Whitecaps vs New England - Stream 3 (EN)"
-          },
-          {
-            "label": "dep.m3u8",
-            "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+            "label": "tsn.m3u8",
+            "url": "https://daffodil.shadow-ran.online/tsn.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-8",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "dep.m3u8",
+            "path": "tsn.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-8",
               "Origin": "https://roxiestreams.su",
@@ -179,7 +156,7 @@
               "home": "Vancouver Whitecaps",
               "away": "New England"
             },
-            "display_name": "Vancouver Whitecaps vs New England - dep.m3u8"
+            "display_name": "Vancouver Whitecaps vs New England - tsn.m3u8"
           }
         ]
       },
@@ -422,11 +399,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba.m3u8",
+            "url": "https://admin.shadow-ran.online/nba.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nba-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "admin",
             "path": "nba.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nba-streams-1",
@@ -935,11 +912,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nba7.m3u8",
+            "url": "https://admin.shadow-ran.online/nba7.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nba-streams-7",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "admin",
             "path": "nba7.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nba-streams-7",
@@ -1247,11 +1224,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
+            "url": "https://admin.shadow-ran.online/nhl2.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nhl-streams-2",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "admin",
             "path": "nhl2.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nhl-streams-2",
@@ -1304,11 +1281,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/nhl3.m3u8",
+            "url": "https://admin2.shadow-ran.online/nhl3.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nhl-streams-3",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "nhl3.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nhl-streams-3",
@@ -1351,11 +1328,11 @@
         ]
       },
       {
-        "title": "Seattle Kraken vs Pittsburgh Penguins",
+        "title": "New York Islanders vs Vegas Golden Knights",
         "sport": "nhl",
         "matchup": {
-          "home": "Seattle Kraken",
-          "away": "Pittsburgh Penguins"
+          "home": "New York Islanders",
+          "away": "Vegas Golden Knights"
         },
         "page": "https://roxiestreams.su/nhl-streams-4",
         "streams": [
@@ -1375,12 +1352,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Seattle Kraken vs Pittsburgh Penguins",
+            "event_title": "New York Islanders vs Vegas Golden Knights",
             "matchup": {
-              "home": "Seattle Kraken",
-              "away": "Pittsburgh Penguins"
+              "home": "New York Islanders",
+              "away": "Vegas Golden Knights"
             },
-            "display_name": "Seattle Kraken vs Pittsburgh Penguins - Stream 1"
+            "display_name": "New York Islanders vs Vegas Golden Knights - Stream 1"
           },
           {
             "label": "nhl4.m3u8",
@@ -1398,12 +1375,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Seattle Kraken vs Pittsburgh Penguins",
+            "event_title": "New York Islanders vs Vegas Golden Knights",
             "matchup": {
-              "home": "Seattle Kraken",
-              "away": "Pittsburgh Penguins"
+              "home": "New York Islanders",
+              "away": "Vegas Golden Knights"
             },
-            "display_name": "Seattle Kraken vs Pittsburgh Penguins - nhl4.m3u8"
+            "display_name": "New York Islanders vs Vegas Golden Knights - nhl4.m3u8"
           }
         ]
       },
@@ -1475,11 +1452,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
+            "url": "https://admin.shadow-ran.online/nhl6.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nhl-streams-6",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
+            "subdomain": "admin",
             "path": "nhl6.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nhl-streams-6",
@@ -1577,37 +1554,6 @@
             "display_name": "Carolina Hurricanes vs Colorado Avalanche - nhl7.m3u8"
           }
         ]
-      },
-      {
-        "title": "New York Islanders vs Vegas Golden Knights",
-        "sport": "nhl",
-        "matchup": {
-          "home": "New York Islanders",
-          "away": "Vegas Golden Knights"
-        },
-        "page": "https://roxiestreams.su/nhl-streams-8",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nhl-streams-8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nhl-streams-8",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "New York Islanders vs Vegas Golden Knights",
-            "matchup": {
-              "home": "New York Islanders",
-              "away": "Vegas Golden Knights"
-            },
-            "display_name": "New York Islanders vs Vegas Golden Knights"
-          }
-        ]
       }
     ],
     "fighting": [
@@ -1669,6 +1615,54 @@
         ]
       },
       {
+        "title": "ZFN 5",
+        "sport": "fighting",
+        "matchup": null,
+        "page": "https://roxiestreams.su/ppv-streams-2",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/ppv2.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/ppv-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "ppv2.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/ppv-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "fighting",
+            "event_title": "ZFN 5",
+            "matchup": null,
+            "display_name": "ZFN 5 - Stream 1"
+          },
+          {
+            "label": "ppv2.m3u8",
+            "url": "https://daffodil.shadow-ran.online/ppv2.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/ppv-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "ppv2.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/ppv-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "fighting",
+            "event_title": "ZFN 5",
+            "matchup": null,
+            "display_name": "ZFN 5 - ppv2.m3u8"
+          }
+        ]
+      },
+      {
         "title": "WWE Smackdown",
         "sport": "fighting",
         "matchup": null,
@@ -1676,11 +1670,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/wwe.m3u8",
+            "url": "https://admin2.shadow-ran.online/wwe.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/wwe-streams",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
+            "subdomain": "admin2",
             "path": "wwe.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/wwe-streams",
@@ -2050,8 +2044,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1 (PC)",
-        "Stream 2 (ES)",
-        "Stream 3 (EN)",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -3595,7 +3588,7 @@
         },
         {
           "label": "New York Islanders vs Vegas Golden Knights",
-          "url": "https://roxiestreams.su/nhl-streams-8"
+          "url": "https://roxiestreams.su/nhl-streams-4"
         },
         {
           "label": "Stream Request (Discord)",
@@ -4065,8 +4058,99 @@
         }
       ]
     },
-    "https://roxiestreams.su/nhl-streams-8": {
-      "url": "https://roxiestreams.su/nhl-streams-8",
+    "https://roxiestreams.su/fighting": {
+      "url": "https://roxiestreams.su/fighting",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [
+        "Upcoming Fighting Events"
+      ],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "DeMoor vs Arlovski",
+        "WWE Smackdown",
+        "ZFN 5",
+        "East vs West XXVIII",
+        "AEW: Worlds End",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.su/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.su/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.su/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.su/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.su/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.su/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.su/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.su/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.su/multiview"
+        },
+        {
+          "label": "DeMoor vs Arlovski",
+          "url": "https://roxiestreams.su/ppv-streams-1"
+        },
+        {
+          "label": "WWE Smackdown",
+          "url": "https://roxiestreams.su/wwe-streams"
+        },
+        {
+          "label": "ZFN 5",
+          "url": "https://roxiestreams.su/ppv-streams-2"
+        },
+        {
+          "label": "East vs West XXVIII",
+          "url": "https://roxiestreams.su/ppv-streams-1"
+        },
+        {
+          "label": "AEW: Worlds End",
+          "url": "https://roxiestreams.su/aew"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.su/ppv-streams-1": {
+      "url": "https://roxiestreams.su/ppv-streams-1",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -4131,89 +4215,8 @@
         }
       ]
     },
-    "https://roxiestreams.su/fighting": {
-      "url": "https://roxiestreams.su/fighting",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [
-        "Upcoming Fighting Events"
-      ],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "WWE Smackdown",
-        "East vs West XXVIII",
-        "AEW: Worlds End",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "WWE Smackdown",
-          "url": "https://roxiestreams.su/wwe-streams"
-        },
-        {
-          "label": "East vs West XXVIII",
-          "url": "https://roxiestreams.su/ppv-streams-1"
-        },
-        {
-          "label": "AEW: Worlds End",
-          "url": "https://roxiestreams.su/aew"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.su/ppv-streams-1": {
-      "url": "https://roxiestreams.su/ppv-streams-1",
+    "https://roxiestreams.su/ppv-streams-2": {
+      "url": "https://roxiestreams.su/ppv-streams-2",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
       "headings": [],
       "controls": [
@@ -4699,13 +4702,13 @@
           "display_name": "ES Tunis vs Petro De Luanda - beines.m3u8"
         },
         {
-          "label": "Stream 2 (ES)",
-          "url": "https://admin2.shadow-ran.online/dep.m3u8",
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/tsn.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-8",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "dep.m3u8",
+          "path": "tsn.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-8",
             "Origin": "https://roxiestreams.su",
@@ -4719,39 +4722,16 @@
             "home": "Vancouver Whitecaps",
             "away": "New England"
           },
-          "display_name": "Vancouver Whitecaps vs New England - Stream 2 (ES)"
+          "display_name": "Vancouver Whitecaps vs New England - Stream 2"
         },
         {
-          "label": "Stream 3 (EN)",
-          "url": "https://admin2.shadow-ran.online/prem.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-8",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "prem.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-8",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Vancouver Whitecaps vs New England",
-          "matchup": {
-            "home": "Vancouver Whitecaps",
-            "away": "New England"
-          },
-          "display_name": "Vancouver Whitecaps vs New England - Stream 3 (EN)"
-        },
-        {
-          "label": "dep.m3u8",
-          "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+          "label": "tsn.m3u8",
+          "url": "https://daffodil.shadow-ran.online/tsn.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-8",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "dep.m3u8",
+          "path": "tsn.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-8",
             "Origin": "https://roxiestreams.su",
@@ -4765,7 +4745,7 @@
             "home": "Vancouver Whitecaps",
             "away": "New England"
           },
-          "display_name": "Vancouver Whitecaps vs New England - dep.m3u8"
+          "display_name": "Vancouver Whitecaps vs New England - tsn.m3u8"
         },
         {
           "label": "Direct Link",
@@ -4975,11 +4955,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba.m3u8",
+          "url": "https://admin.shadow-ran.online/nba.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nba-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "admin",
           "path": "nba.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nba-streams-1",
@@ -5389,11 +5369,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nba7.m3u8",
+          "url": "https://admin.shadow-ran.online/nba7.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nba-streams-7",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "admin",
           "path": "nba7.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nba-streams-7",
@@ -5613,8 +5593,7 @@
         "https://roxiestreams.su/nhl-streams-4",
         "https://roxiestreams.su/nhl-streams-5",
         "https://roxiestreams.su/nhl-streams-6",
-        "https://roxiestreams.su/nhl-streams-7",
-        "https://roxiestreams.su/nhl-streams-8"
+        "https://roxiestreams.su/nhl-streams-7"
       ],
       "streams": [
         {
@@ -5665,11 +5644,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nhl2.m3u8",
+          "url": "https://admin.shadow-ran.online/nhl2.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nhl-streams-2",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "admin",
           "path": "nhl2.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nhl-streams-2",
@@ -5711,11 +5690,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/nhl3.m3u8",
+          "url": "https://admin2.shadow-ran.online/nhl3.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nhl-streams-3",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "nhl3.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nhl-streams-3",
@@ -5771,12 +5750,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Seattle Kraken vs Pittsburgh Penguins",
+          "event_title": "New York Islanders vs Vegas Golden Knights",
           "matchup": {
-            "home": "Seattle Kraken",
-            "away": "Pittsburgh Penguins"
+            "home": "New York Islanders",
+            "away": "Vegas Golden Knights"
           },
-          "display_name": "Seattle Kraken vs Pittsburgh Penguins - Stream 1"
+          "display_name": "New York Islanders vs Vegas Golden Knights - Stream 1"
         },
         {
           "label": "nhl4.m3u8",
@@ -5794,12 +5773,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Seattle Kraken vs Pittsburgh Penguins",
+          "event_title": "New York Islanders vs Vegas Golden Knights",
           "matchup": {
-            "home": "Seattle Kraken",
-            "away": "Pittsburgh Penguins"
+            "home": "New York Islanders",
+            "away": "Vegas Golden Knights"
           },
-          "display_name": "Seattle Kraken vs Pittsburgh Penguins - nhl4.m3u8"
+          "display_name": "New York Islanders vs Vegas Golden Knights - nhl4.m3u8"
         },
         {
           "label": "Stream 1",
@@ -5849,11 +5828,11 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/nhl6.m3u8",
+          "url": "https://admin.shadow-ran.online/nhl6.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nhl-streams-6",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
+          "subdomain": "admin",
           "path": "nhl6.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nhl-streams-6",
@@ -5938,26 +5917,6 @@
             "away": "Colorado Avalanche"
           },
           "display_name": "Carolina Hurricanes vs Colorado Avalanche - nhl7.m3u8"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nhl-streams-8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nhl-streams-8",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "New York Islanders vs Vegas Golden Knights",
-          "matchup": {
-            "home": "New York Islanders",
-            "away": "Vegas Golden Knights"
-          },
-          "display_name": "New York Islanders vs Vegas Golden Knights"
         }
       ]
     },
@@ -5965,6 +5924,7 @@
       "pages": [
         "https://roxiestreams.su/fighting",
         "https://roxiestreams.su/ppv-streams-1",
+        "https://roxiestreams.su/ppv-streams-2",
         "https://roxiestreams.su/wwe-streams"
       ],
       "streams": [
@@ -6016,11 +5976,51 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/wwe.m3u8",
+          "url": "https://admin2.shadow-ran.online/ppv2.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/ppv-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "ppv2.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/ppv-streams-2",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "fighting",
+          "event_title": "ZFN 5",
+          "matchup": null,
+          "display_name": "ZFN 5 - Stream 1"
+        },
+        {
+          "label": "ppv2.m3u8",
+          "url": "https://daffodil.shadow-ran.online/ppv2.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/ppv-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "ppv2.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/ppv-streams-2",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "fighting",
+          "event_title": "ZFN 5",
+          "matchup": null,
+          "display_name": "ZFN 5 - ppv2.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/wwe.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/wwe-streams",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
+          "subdomain": "admin2",
           "path": "wwe.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/wwe-streams",
