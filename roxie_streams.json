@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T19:29:15+00:00",
+  "scraped_at": "2026-12-19T22:26:42+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -143,7 +143,7 @@
         "page": "https://roxiestreams.su/soccer-streams-6",
         "streams": [
           {
-            "label": "Stream 1",
+            "label": "Stream 2 (ES)",
             "url": "https://admin2.shadow-ran.online/dep.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-6",
@@ -163,7 +163,30 @@
               "home": "Barcelona",
               "away": "Real Sociedad"
             },
-            "display_name": "Barcelona vs Real Sociedad - Stream 1"
+            "display_name": "Barcelona vs Real Sociedad - Stream 2 (ES)"
+          },
+          {
+            "label": "Stream 3 (EN)",
+            "url": "https://admin2.shadow-ran.online/barca.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "barca.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-6",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Barcelona vs Real Sociedad",
+            "matchup": {
+              "home": "Barcelona",
+              "away": "Real Sociedad"
+            },
+            "display_name": "Barcelona vs Real Sociedad - Stream 3 (EN)"
           },
           {
             "label": "dep.m3u8",
@@ -1806,11 +1829,11 @@
         ]
       },
       {
-        "title": "Utah Mammoth vs Edmonton Oilers",
+        "title": "San Jose Sharks vs Vancouver Canucks",
         "sport": "nhl",
         "matchup": {
-          "home": "Utah Mammoth",
-          "away": "Edmonton Oilers"
+          "home": "San Jose Sharks",
+          "away": "Vancouver Canucks"
         },
         "page": "https://roxiestreams.su/nhl-streams-3",
         "streams": [
@@ -1830,12 +1853,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Edmonton Oilers",
+            "event_title": "San Jose Sharks vs Vancouver Canucks",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Edmonton Oilers"
+              "home": "San Jose Sharks",
+              "away": "Vancouver Canucks"
             },
-            "display_name": "Utah Mammoth vs Edmonton Oilers - Stream 1"
+            "display_name": "San Jose Sharks vs Vancouver Canucks - Stream 1"
           },
           {
             "label": "nhl3.m3u8",
@@ -1853,12 +1876,12 @@
             },
             "drm_keys": null,
             "sport": "nhl",
-            "event_title": "Utah Mammoth vs Edmonton Oilers",
+            "event_title": "San Jose Sharks vs Vancouver Canucks",
             "matchup": {
-              "home": "Utah Mammoth",
-              "away": "Edmonton Oilers"
+              "home": "San Jose Sharks",
+              "away": "Vancouver Canucks"
             },
-            "display_name": "Utah Mammoth vs Edmonton Oilers - nhl3.m3u8"
+            "display_name": "San Jose Sharks vs Vancouver Canucks - nhl3.m3u8"
           }
         ]
       },
@@ -2087,68 +2110,6 @@
               "away": "Minnesota Wild"
             },
             "display_name": "Montreal Canadiens vs Minnesota Wild - nhl7.m3u8"
-          }
-        ]
-      },
-      {
-        "title": "Dallas Stars vs Winnipeg Jets",
-        "sport": "nhl",
-        "matchup": {
-          "home": "Dallas Stars",
-          "away": "Winnipeg Jets"
-        },
-        "page": "https://roxiestreams.su/nhl-streams-8",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nhl-streams-8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nhl-streams-8",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "Dallas Stars vs Winnipeg Jets",
-            "matchup": {
-              "home": "Dallas Stars",
-              "away": "Winnipeg Jets"
-            },
-            "display_name": "Dallas Stars vs Winnipeg Jets"
-          }
-        ]
-      },
-      {
-        "title": "San Jose Sharks vs Vancouver Canucks",
-        "sport": "nhl",
-        "matchup": {
-          "home": "San Jose Sharks",
-          "away": "Vancouver Canucks"
-        },
-        "page": "https://roxiestreams.su/nhl-streams-9",
-        "streams": [
-          {
-            "label": "Direct Link",
-            "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/nhl-streams-9",
-            "headers": {
-              "Referer": "https://roxiestreams.su/nhl-streams-9",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nhl",
-            "event_title": "San Jose Sharks vs Vancouver Canucks",
-            "matchup": {
-              "home": "San Jose Sharks",
-              "away": "Vancouver Canucks"
-            },
-            "display_name": "San Jose Sharks vs Vancouver Canucks"
           }
         ]
       }
@@ -3006,7 +2967,9 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "Stream 1",
+        "Stream 1 (PC)",
+        "Stream 2 (ES)",
+        "Stream 3 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5067,11 +5030,11 @@
         },
         {
           "label": "Dallas Stars vs Winnipeg Jets",
-          "url": "https://roxiestreams.su/nhl-streams-8"
+          "url": "https://roxiestreams.su/nhl-streams-3"
         },
         {
           "label": "San Jose Sharks vs Vancouver Canucks",
-          "url": "https://roxiestreams.su/nhl-streams-9"
+          "url": "https://roxiestreams.su/nhl-streams-3"
         },
         {
           "label": "Stream Request (Discord)",
@@ -5541,138 +5504,6 @@
         }
       ]
     },
-    "https://roxiestreams.su/nhl-streams-8": {
-      "url": "https://roxiestreams.su/nhl-streams-8",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
-    "https://roxiestreams.su/nhl-streams-9": {
-      "url": "https://roxiestreams.su/nhl-streams-9",
-      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
-      "headings": [],
-      "controls": [
-        "RoxieStreams",
-        "Soccer",
-        "MLB",
-        "NBA",
-        "NFL",
-        "NHL",
-        "Fighting",
-        "Motorsports",
-        "Stream Request (Discord)",
-        "MultiView",
-        "Stream 1",
-        "Switch to Chatango",
-        "Stream Request (Discord)"
-      ],
-      "links": [
-        {
-          "label": "RoxieStreams",
-          "url": "https://roxiestreams.su/"
-        },
-        {
-          "label": "Soccer",
-          "url": "https://roxiestreams.su/soccer"
-        },
-        {
-          "label": "MLB",
-          "url": "https://roxiestreams.su/mlb"
-        },
-        {
-          "label": "NBA",
-          "url": "https://roxiestreams.su/nba"
-        },
-        {
-          "label": "NFL",
-          "url": "https://roxiestreams.su/nfl"
-        },
-        {
-          "label": "NHL",
-          "url": "https://roxiestreams.su/nhl"
-        },
-        {
-          "label": "Fighting",
-          "url": "https://roxiestreams.su/fighting"
-        },
-        {
-          "label": "Motorsports",
-          "url": "https://roxiestreams.su/motorsports"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        },
-        {
-          "label": "MultiView",
-          "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/DT9g7K3ZSM"
-        }
-      ]
-    },
     "https://roxiestreams.su/fighting": {
       "url": "https://roxiestreams.su/fighting",
       "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
@@ -5690,7 +5521,6 @@
         "Motorsports",
         "Stream Request (Discord)",
         "MultiView",
-        "ZFN 5",
         "PFL Lyon: Lapilus vs. McKee",
         "Cacace vs. Ball",
         "East vs West XXVIII",
@@ -5741,10 +5571,6 @@
         {
           "label": "MultiView",
           "url": "https://roxiestreams.su/multiview"
-        },
-        {
-          "label": "ZFN 5",
-          "url": "https://roxiestreams.su/ppv-streams-2"
         },
         {
           "label": "PFL Lyon: Lapilus vs. McKee",
@@ -6482,7 +6308,7 @@
           "display_name": "Roma vs Juventus - golazo.m3u8"
         },
         {
-          "label": "Stream 1",
+          "label": "Stream 2 (ES)",
           "url": "https://admin2.shadow-ran.online/dep.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-6",
@@ -6502,7 +6328,30 @@
             "home": "Barcelona",
             "away": "Real Sociedad"
           },
-          "display_name": "Barcelona vs Real Sociedad - Stream 1"
+          "display_name": "Barcelona vs Real Sociedad - Stream 2 (ES)"
+        },
+        {
+          "label": "Stream 3 (EN)",
+          "url": "https://admin2.shadow-ran.online/barca.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "barca.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-6",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Barcelona vs Real Sociedad",
+          "matchup": {
+            "home": "Barcelona",
+            "away": "Real Sociedad"
+          },
+          "display_name": "Barcelona vs Real Sociedad - Stream 3 (EN)"
         },
         {
           "label": "dep.m3u8",
@@ -7785,9 +7634,7 @@
         "https://roxiestreams.su/nhl-streams-4",
         "https://roxiestreams.su/nhl-streams-5",
         "https://roxiestreams.su/nhl-streams-6",
-        "https://roxiestreams.su/nhl-streams-7",
-        "https://roxiestreams.su/nhl-streams-8",
-        "https://roxiestreams.su/nhl-streams-9"
+        "https://roxiestreams.su/nhl-streams-7"
       ],
       "streams": [
         {
@@ -7898,12 +7745,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Edmonton Oilers",
+          "event_title": "San Jose Sharks vs Vancouver Canucks",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Edmonton Oilers"
+            "home": "San Jose Sharks",
+            "away": "Vancouver Canucks"
           },
-          "display_name": "Utah Mammoth vs Edmonton Oilers - Stream 1"
+          "display_name": "San Jose Sharks vs Vancouver Canucks - Stream 1"
         },
         {
           "label": "nhl3.m3u8",
@@ -7921,12 +7768,12 @@
           },
           "drm_keys": null,
           "sport": "nhl",
-          "event_title": "Utah Mammoth vs Edmonton Oilers",
+          "event_title": "San Jose Sharks vs Vancouver Canucks",
           "matchup": {
-            "home": "Utah Mammoth",
-            "away": "Edmonton Oilers"
+            "home": "San Jose Sharks",
+            "away": "Vancouver Canucks"
           },
-          "display_name": "Utah Mammoth vs Edmonton Oilers - nhl3.m3u8"
+          "display_name": "San Jose Sharks vs Vancouver Canucks - nhl3.m3u8"
         },
         {
           "label": "Stream 1",
@@ -8111,46 +7958,6 @@
             "away": "Minnesota Wild"
           },
           "display_name": "Montreal Canadiens vs Minnesota Wild - nhl7.m3u8"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nhl-streams-8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nhl-streams-8",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "Dallas Stars vs Winnipeg Jets",
-          "matchup": {
-            "home": "Dallas Stars",
-            "away": "Winnipeg Jets"
-          },
-          "display_name": "Dallas Stars vs Winnipeg Jets"
-        },
-        {
-          "label": "Direct Link",
-          "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/nhl-streams-9",
-          "headers": {
-            "Referer": "https://roxiestreams.su/nhl-streams-9",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nhl",
-          "event_title": "San Jose Sharks vs Vancouver Canucks",
-          "matchup": {
-            "home": "San Jose Sharks",
-            "away": "Vancouver Canucks"
-          },
-          "display_name": "San Jose Sharks vs Vancouver Canucks"
         }
       ]
     },
@@ -8650,7 +8457,7 @@
       ]
     }
   },
-  "stream_count": 94,
+  "stream_count": 93,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
