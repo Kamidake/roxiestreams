@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T15:57:49+00:00",
+  "scraped_at": "2026-12-19T19:29:15+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -26,13 +26,13 @@
       "start_time": "Dec 19, 2026 9:00 AM"
     },
     {
-      "name": "NFL",
-      "page": "https://roxiestreams.su/nfl",
-      "start_time": "Dec 19, 2026 2:00 PM"
-    },
-    {
       "name": "East vs West XXVIII",
       "page": "https://roxiestreams.su/ppv-streams-1",
+      "start_time": "Dec 19, 2026 10:00 AM"
+    },
+    {
+      "name": "NFL",
+      "page": "https://roxiestreams.su/nfl",
       "start_time": "Dec 19, 2026 2:00 PM"
     },
     {
@@ -87,12 +87,12 @@
           },
           {
             "label": "Stream 3",
-            "url": "https://admin2.shadow-ran.online/foot.m3u8",
+            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-1",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "foot.m3u8",
+            "path": "beinhk.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-1",
               "Origin": "https://roxiestreams.su",
@@ -1021,29 +1021,6 @@
         "page": "https://roxiestreams.su/soccer-streams-7",
         "streams": [
           {
-            "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/soccer-streams-7",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "beinhk.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/soccer-streams-7",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "soccer",
-            "event_title": "Milan vs Como",
-            "matchup": {
-              "home": "Milan",
-              "away": "Como"
-            },
-            "display_name": "Milan vs Como - Stream 1"
-          },
-          {
             "label": "beinhk.m3u8",
             "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
@@ -1416,39 +1393,16 @@
     ],
     "nfl": [
       {
-        "title": "Iowa vs Tennessee",
+        "title": "South Dakota vs South Dakota State",
         "sport": "nfl",
         "matchup": {
-          "home": "Iowa",
-          "away": "Tennessee"
+          "home": "South Dakota",
+          "away": "South Dakota State"
         },
         "page": "https://roxiestreams.su/ncaa-streams-1",
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin.shadow-ran.online/ncaa.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/ncaa-streams-1",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin",
-            "path": "ncaa.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/ncaa-streams-1",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
-            "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
-            },
-            "display_name": "Iowa vs Tennessee - Stream 1"
-          },
-          {
-            "label": "Stream 2",
             "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/ncaa-streams-1",
@@ -1463,12 +1417,35 @@
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
+            "event_title": "South Dakota vs South Dakota State",
             "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
+              "home": "South Dakota",
+              "away": "South Dakota State"
             },
-            "display_name": "Iowa vs Tennessee - Stream 2"
+            "display_name": "South Dakota vs South Dakota State - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin.shadow-ran.online/ncaa.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/ncaa-streams-1",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin",
+            "path": "ncaa.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/ncaa-streams-1",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "South Dakota vs South Dakota State",
+            "matchup": {
+              "home": "South Dakota",
+              "away": "South Dakota State"
+            },
+            "display_name": "South Dakota vs South Dakota State - Stream 2"
           },
           {
             "label": "ncaa.m3u8",
@@ -1486,12 +1463,12 @@
             },
             "drm_keys": null,
             "sport": "nfl",
-            "event_title": "Iowa vs Tennessee",
+            "event_title": "South Dakota vs South Dakota State",
             "matchup": {
-              "home": "Iowa",
-              "away": "Tennessee"
+              "home": "South Dakota",
+              "away": "South Dakota State"
             },
-            "display_name": "Iowa vs Tennessee - ncaa.m3u8"
+            "display_name": "South Dakota vs South Dakota State - ncaa.m3u8"
           }
         ]
       },
@@ -1526,6 +1503,29 @@
               "away": "Miami"
             },
             "display_name": "Texas Tech vs Miami - Stream 1"
+          },
+          {
+            "label": "Stream 2",
+            "url": "https://admin2.shadow-ran.online/ncaa2alt.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/ncaa-streams-2",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "ncaa2alt.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/ncaa-streams-2",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "nfl",
+            "event_title": "Texas Tech vs Miami",
+            "matchup": {
+              "home": "Texas Tech",
+              "away": "Miami"
+            },
+            "display_name": "Texas Tech vs Miami - Stream 2"
           },
           {
             "label": "ncaa2.m3u8",
@@ -2299,29 +2299,6 @@
               "away": "McKee"
             },
             "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 1"
-          },
-          {
-            "label": "Stream 2",
-            "url": "https://admin2.shadow-ran.online/ppv3alt.m3u8",
-            "type": "m3u8",
-            "source_page": "https://roxiestreams.su/ppv-streams-3",
-            "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "ppv3alt.m3u8",
-            "headers": {
-              "Referer": "https://roxiestreams.su/ppv-streams-3",
-              "Origin": "https://roxiestreams.su",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-              "Accept": "*/*"
-            },
-            "drm_keys": null,
-            "sport": "fighting",
-            "event_title": "PFL Lyon: Lapilus vs. McKee",
-            "matchup": {
-              "home": "PFL Lyon: Lapilus",
-              "away": "McKee"
-            },
-            "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 2"
           },
           {
             "label": "ppv3.m3u8",
@@ -4649,6 +4626,7 @@
         "College GameDay",
         "Iowa vs Tennessee",
         "Boise State vs Texas",
+        "South Dakota vs South Dakota State",
         "Texas Tech vs Miami"
       ],
       "links": [
@@ -4711,6 +4689,10 @@
         {
           "label": "Boise State vs Texas",
           "url": "https://roxiestreams.su/ncaa-streams-2"
+        },
+        {
+          "label": "South Dakota vs South Dakota State",
+          "url": "https://roxiestreams.su/ncaa-streams-1"
         },
         {
           "label": "Texas Tech vs Miami",
@@ -4801,6 +4783,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -5949,7 +5932,6 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
-        "Stream 2",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -6455,12 +6437,12 @@
         },
         {
           "label": "Stream 3",
-          "url": "https://admin2.shadow-ran.online/foot.m3u8",
+          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-1",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "foot.m3u8",
+          "path": "beinhk.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-1",
             "Origin": "https://roxiestreams.su",
@@ -7213,29 +7195,6 @@
           "display_name": "Brentford vs Newcastle - tnt.m3u8"
         },
         {
-          "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/beinhk.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/soccer-streams-7",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "beinhk.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/soccer-streams-7",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "soccer",
-          "event_title": "Milan vs Como",
-          "matchup": {
-            "home": "Milan",
-            "away": "Como"
-          },
-          "display_name": "Milan vs Como - Stream 1"
-        },
-        {
           "label": "beinhk.m3u8",
           "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
@@ -7564,29 +7523,6 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://admin.shadow-ran.online/ncaa.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/ncaa-streams-1",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin",
-          "path": "ncaa.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/ncaa-streams-1",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
-          "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
-          },
-          "display_name": "Iowa vs Tennessee - Stream 1"
-        },
-        {
-          "label": "Stream 2",
           "url": "https://admin2.shadow-ran.online/ncaa.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/ncaa-streams-1",
@@ -7601,12 +7537,35 @@
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
+          "event_title": "South Dakota vs South Dakota State",
           "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
+            "home": "South Dakota",
+            "away": "South Dakota State"
           },
-          "display_name": "Iowa vs Tennessee - Stream 2"
+          "display_name": "South Dakota vs South Dakota State - Stream 1"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin.shadow-ran.online/ncaa.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/ncaa-streams-1",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin",
+          "path": "ncaa.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/ncaa-streams-1",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nfl",
+          "event_title": "South Dakota vs South Dakota State",
+          "matchup": {
+            "home": "South Dakota",
+            "away": "South Dakota State"
+          },
+          "display_name": "South Dakota vs South Dakota State - Stream 2"
         },
         {
           "label": "ncaa.m3u8",
@@ -7624,12 +7583,12 @@
           },
           "drm_keys": null,
           "sport": "nfl",
-          "event_title": "Iowa vs Tennessee",
+          "event_title": "South Dakota vs South Dakota State",
           "matchup": {
-            "home": "Iowa",
-            "away": "Tennessee"
+            "home": "South Dakota",
+            "away": "South Dakota State"
           },
-          "display_name": "Iowa vs Tennessee - ncaa.m3u8"
+          "display_name": "South Dakota vs South Dakota State - ncaa.m3u8"
         },
         {
           "label": "Stream 1",
@@ -7653,6 +7612,29 @@
             "away": "Miami"
           },
           "display_name": "Texas Tech vs Miami - Stream 1"
+        },
+        {
+          "label": "Stream 2",
+          "url": "https://admin2.shadow-ran.online/ncaa2alt.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/ncaa-streams-2",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "ncaa2alt.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/ncaa-streams-2",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "nfl",
+          "event_title": "Texas Tech vs Miami",
+          "matchup": {
+            "home": "Texas Tech",
+            "away": "Miami"
+          },
+          "display_name": "Texas Tech vs Miami - Stream 2"
         },
         {
           "label": "ncaa2.m3u8",
@@ -8298,29 +8280,6 @@
           "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 1"
         },
         {
-          "label": "Stream 2",
-          "url": "https://admin2.shadow-ran.online/ppv3alt.m3u8",
-          "type": "m3u8",
-          "source_page": "https://roxiestreams.su/ppv-streams-3",
-          "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "ppv3alt.m3u8",
-          "headers": {
-            "Referer": "https://roxiestreams.su/ppv-streams-3",
-            "Origin": "https://roxiestreams.su",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-            "Accept": "*/*"
-          },
-          "drm_keys": null,
-          "sport": "fighting",
-          "event_title": "PFL Lyon: Lapilus vs. McKee",
-          "matchup": {
-            "home": "PFL Lyon: Lapilus",
-            "away": "McKee"
-          },
-          "display_name": "PFL Lyon: Lapilus vs. McKee - Stream 2"
-        },
-        {
           "label": "ppv3.m3u8",
           "url": "https://daffodil.shadow-ran.online/ppv3.m3u8",
           "type": "m3u8",
@@ -8691,7 +8650,7 @@
       ]
     }
   },
-  "stream_count": 95,
+  "stream_count": 94,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]

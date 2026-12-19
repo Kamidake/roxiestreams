@@ -1,5 +1,5 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-19T15:57:49+00:00
+# RoxieStreams Playlist - generated 2026-12-19T19:29:15+00:00
 # Source: https://roxiestreams.su
 
 #EXTINF:-1 tvg-name="Roma vs Juventus - Stream 2" group-title="SOCCER - Roma vs Juventus",Roma vs Juventus - Stream 2
@@ -18,7 +18,7 @@ https://admin2.shadow-ran.online/golazo.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/foot.m3u8
+https://admin2.shadow-ran.online/beinhk.m3u8
 
 #EXTINF:-1 tvg-name="Roma vs Juventus - golazo.m3u8" group-title="SOCCER - Roma vs Juventus",Roma vs Juventus - golazo.m3u8
 #EXTGRP:SOCCER - Roma vs Juventus
@@ -308,15 +308,6 @@ https://admin2.shadow-ran.online/tnt.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/tnt.m3u8
 
-#EXTINF:-1 tvg-name="Milan vs Como - Stream 1" group-title="SOCCER - Milan vs Como",Milan vs Como - Stream 1
-#EXTGRP:SOCCER - Milan vs Como
-#EXTDESC:Milan vs Como
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/beinhk.m3u8
-
 #EXTINF:-1 tvg-name="Milan vs Como - beinhk.m3u8" group-title="SOCCER - Milan vs Como",Milan vs Como - beinhk.m3u8
 #EXTGRP:SOCCER - Milan vs Como
 #EXTDESC:Milan vs Como
@@ -434,27 +425,27 @@ https://admin2.shadow-ran.online/nba4.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/nba-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/nba4.m3u8
 
-#EXTINF:-1 tvg-name="Iowa vs Tennessee - Stream 1" group-title="NFL - Iowa vs Tennessee",Iowa vs Tennessee - Stream 1
-#EXTGRP:NFL - Iowa vs Tennessee
-#EXTDESC:Iowa vs Tennessee
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ncaa-streams-1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/ncaa.m3u8
-
-#EXTINF:-1 tvg-name="Iowa vs Tennessee - Stream 2" group-title="NFL - Iowa vs Tennessee",Iowa vs Tennessee - Stream 2
-#EXTGRP:NFL - Iowa vs Tennessee
-#EXTDESC:Iowa vs Tennessee
+#EXTINF:-1 tvg-name="South Dakota vs South Dakota State - Stream 1" group-title="NFL - South Dakota vs South Dakota State",South Dakota vs South Dakota State - Stream 1
+#EXTGRP:NFL - South Dakota vs South Dakota State
+#EXTDESC:South Dakota vs South Dakota State
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ncaa-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/ncaa.m3u8
 
-#EXTINF:-1 tvg-name="Iowa vs Tennessee - ncaa.m3u8" group-title="NFL - Iowa vs Tennessee",Iowa vs Tennessee - ncaa.m3u8
-#EXTGRP:NFL - Iowa vs Tennessee
-#EXTDESC:Iowa vs Tennessee
+#EXTINF:-1 tvg-name="South Dakota vs South Dakota State - Stream 2" group-title="NFL - South Dakota vs South Dakota State",South Dakota vs South Dakota State - Stream 2
+#EXTGRP:NFL - South Dakota vs South Dakota State
+#EXTDESC:South Dakota vs South Dakota State
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/ncaa-streams-1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin.shadow-ran.online/ncaa.m3u8
+
+#EXTINF:-1 tvg-name="South Dakota vs South Dakota State - ncaa.m3u8" group-title="NFL - South Dakota vs South Dakota State",South Dakota vs South Dakota State - ncaa.m3u8
+#EXTGRP:NFL - South Dakota vs South Dakota State
+#EXTDESC:South Dakota vs South Dakota State
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ncaa-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
@@ -469,6 +460,15 @@ https://daffodil.shadow-ran.online/ncaa.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/ncaa2.m3u8
+
+#EXTINF:-1 tvg-name="Texas Tech vs Miami - Stream 2" group-title="NFL - Texas Tech vs Miami",Texas Tech vs Miami - Stream 2
+#EXTGRP:NFL - Texas Tech vs Miami
+#EXTDESC:Texas Tech vs Miami
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/ncaa-streams-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fncaa-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/ncaa-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/ncaa2alt.m3u8
 
 #EXTINF:-1 tvg-name="Texas Tech vs Miami - ncaa2.m3u8" group-title="NFL - Texas Tech vs Miami",Texas Tech vs Miami - ncaa2.m3u8
 #EXTGRP:NFL - Texas Tech vs Miami
@@ -712,15 +712,6 @@ https://daffodil.shadow-ran.online/ppv2.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/ppv3.m3u8
-
-#EXTINF:-1 tvg-name="PFL Lyon: Lapilus vs. McKee - Stream 2" group-title="FIGHTING - PFL Lyon: Lapilus vs. McKee",PFL Lyon: Lapilus vs. McKee - Stream 2
-#EXTGRP:FIGHTING - PFL Lyon: Lapilus vs. McKee
-#EXTDESC:PFL Lyon: Lapilus vs. McKee
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv3alt.m3u8
 
 #EXTINF:-1 tvg-name="PFL Lyon: Lapilus vs. McKee - ppv3.m3u8" group-title="FIGHTING - PFL Lyon: Lapilus vs. McKee",PFL Lyon: Lapilus vs. McKee - ppv3.m3u8
 #EXTGRP:FIGHTING - PFL Lyon: Lapilus vs. McKee
