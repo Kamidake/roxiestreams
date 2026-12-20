@@ -1,59 +1,50 @@
 #EXTM3U
-# RoxieStreams Playlist - generated 2026-12-20T06:43:40+00:00
+# RoxieStreams Playlist - generated 2026-12-20T12:56:51+00:00
 # Source: https://roxiestreams.su
 
-#EXTINF:-1 tvg-name="Fiorentina vs Bologna - Stream 2" group-title="SOCCER - Fiorentina vs Bologna",Fiorentina vs Bologna - Stream 2
-#EXTGRP:SOCCER - Fiorentina vs Bologna
-#EXTDESC:Fiorentina vs Bologna
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/golazo.m3u8
-
-#EXTINF:-1 tvg-name="Fiorentina vs Bologna - Stream 3" group-title="SOCCER - Fiorentina vs Bologna",Fiorentina vs Bologna - Stream 3
-#EXTGRP:SOCCER - Fiorentina vs Bologna
-#EXTDESC:Fiorentina vs Bologna
+#EXTINF:-1 tvg-name="Torino vs Cagliari - Stream 1" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - Stream 1
+#EXTGRP:SOCCER - Torino vs Cagliari
+#EXTDESC:Torino vs Cagliari
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/beinhk.m3u8
 
-#EXTINF:-1 tvg-name="Fiorentina vs Bologna - golazo.m3u8" group-title="SOCCER - Fiorentina vs Bologna",Fiorentina vs Bologna - golazo.m3u8
-#EXTGRP:SOCCER - Fiorentina vs Bologna
-#EXTDESC:Fiorentina vs Bologna
+#EXTINF:-1 tvg-name="Torino vs Cagliari - beinhk.m3u8" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - beinhk.m3u8
+#EXTGRP:SOCCER - Torino vs Cagliari
+#EXTDESC:Torino vs Cagliari
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/golazo.m3u8
+https://daffodil.shadow-ran.online/beinhk.m3u8
 
-#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 2 (ES)" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - Stream 2 (ES)
-#EXTGRP:SOCCER - Nottingham Forest vs Everton
-#EXTDESC:Nottingham Forest vs Everton
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTINF:-1 tvg-name="Deportivo La Coruña vs Real Madrid - Stream 2 (ES)" group-title="SOCCER - Deportivo La Coruña vs Real Madrid",Deportivo La Coruña vs Real Madrid - Stream 2 (ES)
+#EXTGRP:SOCCER - Deportivo La Coruña vs Real Madrid
+#EXTDESC:Deportivo La Coruña vs Real Madrid
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/dep.m3u8
 
-#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 3 (EN)" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - Stream 3 (EN)
-#EXTGRP:SOCCER - Nottingham Forest vs Everton
-#EXTDESC:Nottingham Forest vs Everton
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTINF:-1 tvg-name="Deportivo La Coruña vs Real Madrid - Stream 3 (EN)" group-title="SOCCER - Deportivo La Coruña vs Real Madrid",Deportivo La Coruña vs Real Madrid - Stream 3 (EN)
+#EXTGRP:SOCCER - Deportivo La Coruña vs Real Madrid
+#EXTDESC:Deportivo La Coruña vs Real Madrid
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/barca.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/prem.m3u8
 
-#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - dep.m3u8" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - dep.m3u8
-#EXTGRP:SOCCER - Nottingham Forest vs Everton
-#EXTDESC:Nottingham Forest vs Everton
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTINF:-1 tvg-name="Deportivo La Coruña vs Real Madrid - dep.m3u8" group-title="SOCCER - Deportivo La Coruña vs Real Madrid",Deportivo La Coruña vs Real Madrid - dep.m3u8
+#EXTGRP:SOCCER - Deportivo La Coruña vs Real Madrid
+#EXTDESC:Deportivo La Coruña vs Real Madrid
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/dep.m3u8
 
 #EXTINF:-1 tvg-name="Rangers vs Hearts - Stream 1" group-title="SOCCER - Rangers vs Hearts",Rangers vs Hearts - Stream 1
@@ -63,52 +54,70 @@ https://daffodil.shadow-ran.online/dep.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-10","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/foot.m3u8
+https://admin2.shadow-ran.online/cbssn.m3u8
 
-#EXTINF:-1 tvg-name="Rangers vs Hearts - foot.m3u8" group-title="SOCCER - Rangers vs Hearts",Rangers vs Hearts - foot.m3u8
+#EXTINF:-1 tvg-name="Rangers vs Hearts - Stream 2" group-title="SOCCER - Rangers vs Hearts",Rangers vs Hearts - Stream 2
 #EXTGRP:SOCCER - Rangers vs Hearts
 #EXTDESC:Rangers vs Hearts
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-10","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/foot.m3u8
+https://admin2.shadow-ran.online/foot.m3u8
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia M'gladbach - Stream 1" group-title="SOCCER - Schalke 04 vs Borussia M'gladbach",Schalke 04 vs Borussia M'gladbach - Stream 1
-#EXTGRP:SOCCER - Schalke 04 vs Borussia M'gladbach
-#EXTDESC:Schalke 04 vs Borussia M'gladbach
+#EXTINF:-1 tvg-name="Rangers vs Hearts - cbssn.m3u8" group-title="SOCCER - Rangers vs Hearts",Rangers vs Hearts - cbssn.m3u8
+#EXTGRP:SOCCER - Rangers vs Hearts
+#EXTDESC:Rangers vs Hearts
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-10&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-10","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/cbssn.m3u8
+
+#EXTINF:-1 tvg-name="Schalke 04 vs M'gladbach - Stream 1" group-title="SOCCER - Schalke 04 vs M'gladbach",Schalke 04 vs M'gladbach - Stream 1
+#EXTGRP:SOCCER - Schalke 04 vs M'gladbach
+#EXTDESC:Schalke 04 vs M'gladbach
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-11","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/stoke.m3u8
+https://admin2.shadow-ran.online/one.m3u8
 
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia M'gladbach - stoke.m3u8" group-title="SOCCER - Schalke 04 vs Borussia M'gladbach",Schalke 04 vs Borussia M'gladbach - stoke.m3u8
-#EXTGRP:SOCCER - Schalke 04 vs Borussia M'gladbach
-#EXTDESC:Schalke 04 vs Borussia M'gladbach
+#EXTINF:-1 tvg-name="Schalke 04 vs M'gladbach - one.m3u8" group-title="SOCCER - Schalke 04 vs M'gladbach",Schalke 04 vs M'gladbach - one.m3u8
+#EXTGRP:SOCCER - Schalke 04 vs M'gladbach
+#EXTDESC:Schalke 04 vs M'gladbach
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-11&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-11","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/stoke.m3u8
+https://daffodil.shadow-ran.online/one.m3u8
 
-#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 1" group-title="SOCCER - Arsenal vs Manchester United",Arsenal vs Manchester United - Stream 1
+#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 2" group-title="SOCCER - Arsenal vs Manchester United",Arsenal vs Manchester United - Stream 2
 #EXTGRP:SOCCER - Arsenal vs Manchester United
 #EXTDESC:Arsenal vs Manchester United
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-12","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/port.m3u8
+https://admin2.shadow-ran.online/main.m3u8
 
-#EXTINF:-1 tvg-name="Arsenal vs Manchester United - port.m3u8" group-title="SOCCER - Arsenal vs Manchester United",Arsenal vs Manchester United - port.m3u8
+#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 3" group-title="SOCCER - Arsenal vs Manchester United",Arsenal vs Manchester United - Stream 3
 #EXTGRP:SOCCER - Arsenal vs Manchester United
 #EXTDESC:Arsenal vs Manchester United
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-12","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/port.m3u8
+https://admin2.shadow-ran.online/sky8.m3u8
+
+#EXTINF:-1 tvg-name="Arsenal vs Manchester United - main.m3u8" group-title="SOCCER - Arsenal vs Manchester United",Arsenal vs Manchester United - main.m3u8
+#EXTGRP:SOCCER - Arsenal vs Manchester United
+#EXTDESC:Arsenal vs Manchester United
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-12&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-12","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/main.m3u8
 
 #EXTINF:-1 tvg-name="Al Nassr vs Al Kholood - Stream 1" group-title="SOCCER - Al Nassr vs Al Kholood",Al Nassr vs Al Kholood - Stream 1
 #EXTGRP:SOCCER - Al Nassr vs Al Kholood
@@ -117,115 +126,61 @@ https://daffodil.shadow-ran.online/port.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-13&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-13","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/sky7.m3u8
+https://admin2.shadow-ran.online/fs2.m3u8
 
-#EXTINF:-1 tvg-name="Al Nassr vs Al Kholood - sky7.m3u8" group-title="SOCCER - Al Nassr vs Al Kholood",Al Nassr vs Al Kholood - sky7.m3u8
+#EXTINF:-1 tvg-name="Al Nassr vs Al Kholood - fs2.m3u8" group-title="SOCCER - Al Nassr vs Al Kholood",Al Nassr vs Al Kholood - fs2.m3u8
 #EXTGRP:SOCCER - Al Nassr vs Al Kholood
 #EXTDESC:Al Nassr vs Al Kholood
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-13&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-13","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/sky7.m3u8
+https://daffodil.shadow-ran.online/fs2.m3u8
 
-#EXTINF:-1 tvg-name="Atalanta vs Napoli - Stream 1" group-title="SOCCER - Atalanta vs Napoli",Atalanta vs Napoli - Stream 1
+#EXTINF:-1 tvg-name="Atalanta vs Napoli - Stream 2" group-title="SOCCER - Atalanta vs Napoli",Atalanta vs Napoli - Stream 2
 #EXTGRP:SOCCER - Atalanta vs Napoli
 #EXTDESC:Atalanta vs Napoli
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-14&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-14","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/usa.m3u8
+https://admin2.shadow-ran.online/golazo.m3u8
 
-#EXTINF:-1 tvg-name="Atalanta vs Napoli - usa.m3u8" group-title="SOCCER - Atalanta vs Napoli",Atalanta vs Napoli - usa.m3u8
+#EXTINF:-1 tvg-name="Atalanta vs Napoli - golazo.m3u8" group-title="SOCCER - Atalanta vs Napoli",Atalanta vs Napoli - golazo.m3u8
 #EXTGRP:SOCCER - Atalanta vs Napoli
 #EXTDESC:Atalanta vs Napoli
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-14&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-14","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/usa.m3u8
+https://daffodil.shadow-ran.online/golazo.m3u8
 
-#EXTINF:-1 tvg-name="Getafe vs Levante - Stream 1" group-title="SOCCER - Getafe vs Levante",Getafe vs Levante - Stream 1
-#EXTGRP:SOCCER - Getafe vs Levante
-#EXTDESC:Getafe vs Levante
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-15&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-15","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/prem.m3u8
-
-#EXTINF:-1 tvg-name="Getafe vs Levante - Stream 2" group-title="SOCCER - Getafe vs Levante",Getafe vs Levante - Stream 2
-#EXTGRP:SOCCER - Getafe vs Levante
-#EXTDESC:Getafe vs Levante
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-15&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-15","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/sky.m3u8
-
-#EXTINF:-1 tvg-name="Getafe vs Levante - prem.m3u8" group-title="SOCCER - Getafe vs Levante",Getafe vs Levante - prem.m3u8
-#EXTGRP:SOCCER - Getafe vs Levante
-#EXTDESC:Getafe vs Levante
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-15&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-15","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/prem.m3u8
-
-#EXTINF:-1 tvg-name="Aberdeen vs Celtic - Stream 1" group-title="SOCCER - Aberdeen vs Celtic",Aberdeen vs Celtic - Stream 1
+#EXTINF:-1 tvg-name="Aberdeen vs Celtic - foot.m3u8" group-title="SOCCER - Aberdeen vs Celtic",Aberdeen vs Celtic - foot.m3u8
 #EXTGRP:SOCCER - Aberdeen vs Celtic
 #EXTDESC:Aberdeen vs Celtic
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/millwall.m3u8
+https://daffodil.shadow-ran.online/foot.m3u8
 
-#EXTINF:-1 tvg-name="Aberdeen vs Celtic - millwall.m3u8" group-title="SOCCER - Aberdeen vs Celtic",Aberdeen vs Celtic - millwall.m3u8
-#EXTGRP:SOCCER - Aberdeen vs Celtic
-#EXTDESC:Aberdeen vs Celtic
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/millwall.m3u8
-
-#EXTINF:-1 tvg-name="Deportivo La Coruña vs Real Madrid - Stream 1" group-title="SOCCER - Deportivo La Coruña vs Real Madrid",Deportivo La Coruña vs Real Madrid - Stream 1
-#EXTGRP:SOCCER - Deportivo La Coruña vs Real Madrid
-#EXTDESC:Deportivo La Coruña vs Real Madrid
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/cbssn.m3u8
-
-#EXTINF:-1 tvg-name="Deportivo La Coruña vs Real Madrid - cbssn.m3u8" group-title="SOCCER - Deportivo La Coruña vs Real Madrid",Deportivo La Coruña vs Real Madrid - cbssn.m3u8
-#EXTGRP:SOCCER - Deportivo La Coruña vs Real Madrid
-#EXTDESC:Deportivo La Coruña vs Real Madrid
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/cbssn.m3u8
-
-#EXTINF:-1 tvg-name="Lens vs Reipertswiller - Stream 1" group-title="SOCCER - Lens vs Reipertswiller",Lens vs Reipertswiller - Stream 1
+#EXTINF:-1 tvg-name="Lens vs Reipertswiller - Stream 2 (ES)" group-title="SOCCER - Lens vs Reipertswiller",Lens vs Reipertswiller - Stream 2 (ES)
 #EXTGRP:SOCCER - Lens vs Reipertswiller
 #EXTDESC:Lens vs Reipertswiller
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/plus.m3u8
+https://admin2.shadow-ran.online/beines.m3u8
 
-#EXTINF:-1 tvg-name="Lens vs Reipertswiller - plus.m3u8" group-title="SOCCER - Lens vs Reipertswiller",Lens vs Reipertswiller - plus.m3u8
+#EXTINF:-1 tvg-name="Lens vs Reipertswiller - beines.m3u8" group-title="SOCCER - Lens vs Reipertswiller",Lens vs Reipertswiller - beines.m3u8
 #EXTGRP:SOCCER - Lens vs Reipertswiller
 #EXTDESC:Lens vs Reipertswiller
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/plus.m3u8
+https://daffodil.shadow-ran.online/beines.m3u8
 
 #EXTINF:-1 tvg-name="Brighton vs Ipswich Town - Stream 2" group-title="SOCCER - Brighton vs Ipswich Town",Brighton vs Ipswich Town - Stream 2
 #EXTGRP:SOCCER - Brighton vs Ipswich Town
@@ -234,61 +189,52 @@ https://daffodil.shadow-ran.online/plus.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/tnt.m3u8
+https://admin2.shadow-ran.online/usa.m3u8
 
-#EXTINF:-1 tvg-name="Brighton vs Ipswich Town - tnt.m3u8" group-title="SOCCER - Brighton vs Ipswich Town",Brighton vs Ipswich Town - tnt.m3u8
-#EXTGRP:SOCCER - Brighton vs Ipswich Town
-#EXTDESC:Brighton vs Ipswich Town
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-5
+#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 1" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - Stream 1
+#EXTGRP:SOCCER - Nottingham Forest vs Everton
+#EXTDESC:Nottingham Forest vs Everton
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/tnt.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/now.m3u8
 
-#EXTINF:-1 tvg-name="Sunderland vs Crystal Palace - beinhk.m3u8" group-title="SOCCER - Sunderland vs Crystal Palace",Sunderland vs Crystal Palace - beinhk.m3u8
+#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 2" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - Stream 2
+#EXTGRP:SOCCER - Nottingham Forest vs Everton
+#EXTDESC:Nottingham Forest vs Everton
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://admin2.shadow-ran.online/everton.m3u8
+
+#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - now.m3u8" group-title="SOCCER - Nottingham Forest vs Everton",Nottingham Forest vs Everton - now.m3u8
+#EXTGRP:SOCCER - Nottingham Forest vs Everton
+#EXTDESC:Nottingham Forest vs Everton
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-6&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-6","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/now.m3u8
+
+#EXTINF:-1 tvg-name="Sunderland vs Crystal Palace - Stream 1" group-title="SOCCER - Sunderland vs Crystal Palace",Sunderland vs Crystal Palace - Stream 1
 #EXTGRP:SOCCER - Sunderland vs Crystal Palace
 #EXTDESC:Sunderland vs Crystal Palace
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/beinhk.m3u8
+https://admin2.shadow-ran.online/nfl4.m3u8
 
-#EXTINF:-1 tvg-name="Torino vs Cagliari - Stream 1" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - Stream 1
-#EXTGRP:SOCCER - Torino vs Cagliari
-#EXTDESC:Torino vs Cagliari
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-8
+#EXTINF:-1 tvg-name="Sunderland vs Crystal Palace - nfl4.m3u8" group-title="SOCCER - Sunderland vs Crystal Palace",Sunderland vs Crystal Palace - nfl4.m3u8
+#EXTGRP:SOCCER - Sunderland vs Crystal Palace
+#EXTDESC:Sunderland vs Crystal Palace
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-8&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-8","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/one.m3u8
-
-#EXTINF:-1 tvg-name="Torino vs Cagliari - one.m3u8" group-title="SOCCER - Torino vs Cagliari",Torino vs Cagliari - one.m3u8
-#EXTGRP:SOCCER - Torino vs Cagliari
-#EXTDESC:Torino vs Cagliari
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-8&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-8","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/one.m3u8
-
-#EXTINF:-1 tvg-name="Venezia vs Monza - Stream 1" group-title="SOCCER - Venezia vs Monza",Venezia vs Monza - Stream 1
-#EXTGRP:SOCCER - Venezia vs Monza
-#EXTDESC:Venezia vs Monza
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-9&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-9","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/gill.m3u8
-
-#EXTINF:-1 tvg-name="Venezia vs Monza - gill.m3u8" group-title="SOCCER - Venezia vs Monza",Venezia vs Monza - gill.m3u8
-#EXTGRP:SOCCER - Venezia vs Monza
-#EXTDESC:Venezia vs Monza
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-9&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-9","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/gill.m3u8
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fsoccer-streams-7&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
+#EXTHTTP:{"Referer":"https://roxiestreams.su/soccer-streams-7","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
+https://daffodil.shadow-ran.online/nfl4.m3u8
 
 #EXTINF:-1 tvg-name="Washington Wizards vs Brooklyn Nets - Stream 1" group-title="NBA - Washington Wizards vs Brooklyn Nets",Washington Wizards vs Brooklyn Nets - Stream 1
 #EXTGRP:NBA - Washington Wizards vs Brooklyn Nets
@@ -866,209 +812,47 @@ https://admin2.shadow-ran.online/ppv.m3u8
 #EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/ppv.m3u8
 
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - Stream 1" group-title="FIGHTING - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - Stream 1
-#EXTGRP:FIGHTING - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv2.m3u8
-
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - Stream 2" group-title="FIGHTING - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - Stream 2
-#EXTGRP:FIGHTING - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppvalt.m3u8
-
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - ppv2.m3u8" group-title="FIGHTING - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - ppv2.m3u8
-#EXTGRP:FIGHTING - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv2.m3u8
-
-#EXTINF:-1 tvg-name="PFL Lyon: Lapilus vs. McKee - Stream 1" group-title="FIGHTING - PFL Lyon: Lapilus vs. McKee",PFL Lyon: Lapilus vs. McKee - Stream 1
-#EXTGRP:FIGHTING - PFL Lyon: Lapilus vs. McKee
-#EXTDESC:PFL Lyon: Lapilus vs. McKee
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv3.m3u8
-
-#EXTINF:-1 tvg-name="PFL Lyon: Lapilus vs. McKee - ppv3.m3u8" group-title="FIGHTING - PFL Lyon: Lapilus vs. McKee",PFL Lyon: Lapilus vs. McKee - ppv3.m3u8
-#EXTGRP:FIGHTING - PFL Lyon: Lapilus vs. McKee
-#EXTDESC:PFL Lyon: Lapilus vs. McKee
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-3&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-3","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv3.m3u8
-
-#EXTINF:-1 tvg-name="Cacace vs. Ball - Stream 1" group-title="FIGHTING - Cacace vs. Ball",Cacace vs. Ball - Stream 1
-#EXTGRP:FIGHTING - Cacace vs. Ball
-#EXTDESC:Cacace vs. Ball
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv4.m3u8
-
-#EXTINF:-1 tvg-name="Cacace vs. Ball - ppv4.m3u8" group-title="FIGHTING - Cacace vs. Ball",Cacace vs. Ball - ppv4.m3u8
-#EXTGRP:FIGHTING - Cacace vs. Ball
-#EXTDESC:Cacace vs. Ball
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-4&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-4","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv4.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - Stream 1" group-title="FIGHTING - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - Stream 1
-#EXTGRP:FIGHTING - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/ppv5.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - Stream 2" group-title="FIGHTING - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - Stream 2
-#EXTGRP:FIGHTING - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv5.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - ppv5.m3u8" group-title="FIGHTING - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - ppv5.m3u8
-#EXTGRP:FIGHTING - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv5.m3u8
-
-#EXTINF:-1 tvg-name="AEW: Worlds End - Stream 1" group-title="AEW - AEW: Worlds End",AEW: Worlds End - Stream 1
-#EXTGRP:AEW - AEW: Worlds End
-#EXTDESC:AEW: Worlds End
+#EXTINF:-1 tvg-name="Stream 1" group-title="AEW - Stream 1",Stream 1
+#EXTGRP:AEW - Stream 1
+#EXTDESC:Stream 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Faew&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/aew","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/aew.m3u8
 
-#EXTINF:-1 tvg-name="AEW: Worlds End - Stream 2" group-title="AEW - AEW: Worlds End",AEW: Worlds End - Stream 2
-#EXTGRP:AEW - AEW: Worlds End
-#EXTDESC:AEW: Worlds End
+#EXTINF:-1 tvg-name="Stream 2" group-title="AEW - Stream 2",Stream 2
+#EXTGRP:AEW - Stream 2
+#EXTDESC:Stream 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Faew&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/aew","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/aewalt.m3u8
 
-#EXTINF:-1 tvg-name="AEW: Worlds End - aew.m3u8" group-title="AEW - AEW: Worlds End",AEW: Worlds End - aew.m3u8
-#EXTGRP:AEW - AEW: Worlds End
-#EXTDESC:AEW: Worlds End
+#EXTINF:-1 tvg-name="aew.m3u8" group-title="AEW - aew.m3u8",aew.m3u8
+#EXTGRP:AEW - aew.m3u8
+#EXTDESC:aew.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Faew&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/aew","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/aew.m3u8
 
-#EXTINF:-1 tvg-name="World Darts - Day 9 - Stream 1" group-title="DARTS - World Darts - Day 9",World Darts - Day 9 - Stream 1
-#EXTGRP:DARTS - World Darts - Day 9
-#EXTDESC:World Darts - Day 9
+#EXTINF:-1 tvg-name="World Darts - Day 10 - Stream 1" group-title="DARTS - World Darts - Day 10",World Darts - Day 10 - Stream 1
+#EXTGRP:DARTS - World Darts - Day 10
+#EXTDESC:World Darts - Day 10
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/darts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fdarts&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/darts","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://admin2.shadow-ran.online/darts.m3u8
 
-#EXTINF:-1 tvg-name="World Darts - Day 9 - darts.m3u8" group-title="DARTS - World Darts - Day 9",World Darts - Day 9 - darts.m3u8
-#EXTGRP:DARTS - World Darts - Day 9
-#EXTDESC:World Darts - Day 9
+#EXTINF:-1 tvg-name="World Darts - Day 10 - darts.m3u8" group-title="DARTS - World Darts - Day 10",World Darts - Day 10 - darts.m3u8
+#EXTGRP:DARTS - World Darts - Day 10
+#EXTDESC:World Darts - Day 10
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/darts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fdarts&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
 #EXTHTTP:{"Referer":"https://roxiestreams.su/darts","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
 https://daffodil.shadow-ran.online/darts.m3u8
-
-#EXTINF:-1 tvg-name="Jake Paul vs. Doumbe - Stream 1" group-title="PPV - Jake Paul vs. Doumbe",Jake Paul vs. Doumbe - Stream 1
-#EXTGRP:PPV - Jake Paul vs. Doumbe
-#EXTDESC:Jake Paul vs. Doumbe
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv.m3u8
-
-#EXTINF:-1 tvg-name="Jake Paul vs. Doumbe - ppv.m3u8" group-title="PPV - Jake Paul vs. Doumbe",Jake Paul vs. Doumbe - ppv.m3u8
-#EXTGRP:PPV - Jake Paul vs. Doumbe
-#EXTDESC:Jake Paul vs. Doumbe
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-1&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-1","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv.m3u8
-
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - Stream 1" group-title="PPV - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - Stream 1
-#EXTGRP:PPV - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv2.m3u8
-
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - Stream 2" group-title="PPV - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - Stream 2
-#EXTGRP:PPV - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppvalt.m3u8
-
-#EXTINF:-1 tvg-name="DEVIN HANEY vs PARO - ppv2.m3u8" group-title="PPV - DEVIN HANEY vs PARO",DEVIN HANEY vs PARO - ppv2.m3u8
-#EXTGRP:PPV - DEVIN HANEY vs PARO
-#EXTDESC:DEVIN HANEY vs PARO
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-2&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-2","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv2.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - Stream 1" group-title="PPV - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - Stream 1
-#EXTGRP:PPV - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin.shadow-ran.online/ppv5.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - Stream 2" group-title="PPV - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - Stream 2
-#EXTGRP:PPV - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://admin2.shadow-ran.online/ppv5.m3u8
-
-#EXTINF:-1 tvg-name="RAF 16: Chimaev vs. Evans - ppv5.m3u8" group-title="PPV - RAF 16: Chimaev vs. Evans",RAF 16: Chimaev vs. Evans - ppv5.m3u8
-#EXTGRP:PPV - RAF 16: Chimaev vs. Evans
-#EXTDESC:RAF 16: Chimaev vs. Evans
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Froxiestreams.su%2Fppv-streams-5&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F125.0.0.0%20Safari%2F537.36
-#EXTHTTP:{"Referer":"https://roxiestreams.su/ppv-streams-5","Origin":"https://roxiestreams.su","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"}
-https://daffodil.shadow-ran.online/ppv5.m3u8
